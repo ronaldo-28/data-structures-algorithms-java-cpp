@@ -811,6 +811,7 @@
 | [3630-partition-array-for-maximum-xor-and-and](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3630-partition-array-for-maximum-xor-and-and) |
 | [3664-two-letter-card-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3664-two-letter-card-game) |
 | [3713-longest-balanced-substring-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3713-longest-balanced-substring-i) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
@@ -1060,6 +1061,7 @@
 | [3713-longest-balanced-substring-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3713-longest-balanced-substring-i) |
 | [3714-longest-balanced-substring-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3714-longest-balanced-substring-ii) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3749-evaluate-valid-expressions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3749-evaluate-valid-expressions) |
 | [3773-maximum-number-of-equal-length-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3773-maximum-number-of-equal-length-runs) |
 | [3822-design-order-management-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3822-design-order-management-system) |
@@ -1835,6 +1837,7 @@
 | [3707-equal-score-substrings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3707-equal-score-substrings) |
 | [3713-longest-balanced-substring-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3713-longest-balanced-substring-i) |
 | [3714-longest-balanced-substring-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3714-longest-balanced-substring-ii) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3735-lexicographically-smallest-string-after-reverse-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3735-lexicographically-smallest-string-after-reverse-ii) |
 | [3744-find-kth-character-in-expanded-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3744-find-kth-character-in-expanded-string) |
 | [3749-evaluate-valid-expressions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3749-evaluate-valid-expressions) |
@@ -2279,6 +2282,7 @@
 | [3691-maximum-total-subarray-value-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3691-maximum-total-subarray-value-ii) |
 | [3695-maximize-alternating-sum-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3695-maximize-alternating-sum-using-swaps) |
 | [3711-maximum-transactions-without-negative-balance](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3711-maximum-transactions-without-negative-balance) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3730-maximum-calories-burnt-from-jumps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3730-maximum-calories-burnt-from-jumps) |
@@ -3196,6 +3200,7 @@
 | [3679-minimum-discards-to-balance-inventory](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3679-minimum-discards-to-balance-inventory) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3713-longest-balanced-substring-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3713-longest-balanced-substring-i) |
+| [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3773-maximum-number-of-equal-length-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3773-maximum-number-of-equal-length-runs) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
