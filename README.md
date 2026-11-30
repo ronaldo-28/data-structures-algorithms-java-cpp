@@ -714,6 +714,7 @@
 | [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3728-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3728-stable-subarrays-with-equal-boundary-and-interior-sum) |
+| [3729-count-distinct-subarrays-divisible-by-k-in-sorted-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array) |
 | [3730-maximum-calories-burnt-from-jumps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3730-maximum-calories-burnt-from-jumps) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3763-maximum-total-sum-with-threshold-constraints](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3763-maximum-total-sum-with-threshold-constraints) |
@@ -1069,6 +1070,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3721-longest-balanced-subarray-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3721-longest-balanced-subarray-ii) |
 | [3728-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3728-stable-subarrays-with-equal-boundary-and-interior-sum) |
+| [3729-count-distinct-subarrays-divisible-by-k-in-sorted-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array) |
 | [3749-evaluate-valid-expressions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3749-evaluate-valid-expressions) |
 | [3773-maximum-number-of-equal-length-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3773-maximum-number-of-equal-length-runs) |
 | [3822-design-order-management-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3822-design-order-management-system) |
@@ -3422,6 +3424,7 @@
 | [3714-longest-balanced-substring-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3714-longest-balanced-substring-ii) |
 | [3721-longest-balanced-subarray-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3721-longest-balanced-subarray-ii) |
 | [3728-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3728-stable-subarrays-with-equal-boundary-and-interior-sum) |
+| [3729-count-distinct-subarrays-divisible-by-k-in-sorted-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
