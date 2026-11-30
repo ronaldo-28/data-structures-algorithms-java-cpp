@@ -1469,6 +1469,7 @@
 | [3704-count-no-zero-pairs-that-sum-to-n](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3704-count-no-zero-pairs-that-sum-to-n) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3749-evaluate-valid-expressions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3749-evaluate-valid-expressions) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -2748,6 +2749,7 @@
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3701-compute-alternating-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3701-compute-alternating-sum) |
 | [3703-remove-k-balanced-substrings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3703-remove-k-balanced-substrings) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3792-sum-of-increasing-product-blocks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3792-sum-of-increasing-product-blocks) |
 | [4020-elevator-requests-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4020-elevator-requests-i) |
 | [4039-sum-of-decoded-numbers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4039-sum-of-decoded-numbers) |
