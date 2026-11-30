@@ -1,31 +1,31 @@
 class Solution {
+    static int[] f = new int[40001];
+
     public long maxAlternatingSum(int[] nums) {
-        int n = nums.length;
-        int maxVal = 0;
-        for(int i = 0; i < n; i++){
-            if(nums[i]<0) nums[i]*=-1;
-            maxVal = Math.max(nums[i], maxVal);
+        int n = nums.length, m = n >> 1, max = 0;
+        for (int x : nums) {
+            int v = x < 0 ? -x : x;
+            f[v]++;
+            if (v > max) max = v;
         }
-        int[] freq = new int[maxVal+1];
-        for(int x : nums) freq[x]++;
-        int l = 0, r = maxVal;
-        long sum = 0;
-        while(r>l ){
-            while(l < r && freq[l] == 0)l++;
-            while(l < r && freq[r] == 0)r--;
-        
-            int cnt = Math.min(freq[l], freq[r]);
-            freq[l]-=cnt;
-            freq[r]-=cnt;
-            long diff = r*r - l*l;
-            sum+=(diff *cnt);
+        long ans = 0;
+        int c = 0;
+        for (int i = 0; i <= max; i++) {
+            int count = f[i];
+            if (count == 0) continue;
+            f[i] = 0; 
+            long sq = (long) i * i;
+            if (c < m) {
+                int neg = Math.min(count, m - c);
+                ans -= (long) neg * sq;
+                c += neg;
+                count -= neg;
+            }
+            if (count > 0) {
+                ans += (long) count * sq;
+                c += count;
+            }
         }
-        if((freq[r] & 1) != 0){
-            sum += r*r;
-        }
-        else if((freq[l] & 1) != 0){
-            sum += l*l;
-        }
-        return sum;
+        return ans;
     }
 }
