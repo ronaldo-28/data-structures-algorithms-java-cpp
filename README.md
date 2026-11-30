@@ -711,6 +711,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3721-longest-balanced-subarray-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3721-longest-balanced-subarray-ii) |
 | [3724-minimum-operations-to-transform-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3724-minimum-operations-to-transform-array) |
+| [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3730-maximum-calories-burnt-from-jumps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3730-maximum-calories-burnt-from-jumps) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -1467,6 +1468,7 @@
 | [3700-number-of-zigzag-arrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3704-count-no-zero-pairs-that-sum-to-n](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3704-count-no-zero-pairs-that-sum-to-n) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3749-evaluate-valid-expressions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3749-evaluate-valid-expressions) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -2136,6 +2138,7 @@
 | [3700-number-of-zigzag-arrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3704-count-no-zero-pairs-that-sum-to-n](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3704-count-no-zero-pairs-that-sum-to-n) |
 | [3717-minimum-operations-to-make-the-array-beautiful](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3717-minimum-operations-to-make-the-array-beautiful) |
+| [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
@@ -2677,6 +2680,7 @@
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3671-sum-of-beautiful-subsequences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3671-sum-of-beautiful-subsequences) |
+| [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
 | [4037-maximum-valid-split-positions-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4037-maximum-valid-split-positions-ii) |
@@ -3018,6 +3022,7 @@
 | [3643-flip-square-submatrix-vertically](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3643-flip-square-submatrix-vertically) |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3651-minimum-cost-path-with-teleportations) |
 | [3665-twisted-mirror-path-count](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3665-twisted-mirror-path-count) |
+| [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
@@ -3325,6 +3330,7 @@
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 | [3621-number-of-integers-with-popcount-depth-equal-to-k-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3621-number-of-integers-with-popcount-depth-equal-to-k-i) |
+| [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 ## Prefix Sum
 |  |
