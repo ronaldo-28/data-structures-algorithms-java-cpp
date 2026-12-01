@@ -1287,6 +1287,7 @@
 | [1180-count-substrings-with-only-one-distinct-letter](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1180-count-substrings-with-only-one-distinct-letter) |
 | [1183-maximum-number-of-ones](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1183-maximum-number-of-ones) |
 | [1199-minimum-time-to-build-blocks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1199-minimum-time-to-build-blocks) |
+| [1201-ugly-number-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1201-ugly-number-iii) |
 | [1215-stepping-numbers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1215-stepping-numbers) |
 | [1228-missing-number-in-arithmetic-progression](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1228-missing-number-in-arithmetic-progression) |
 | [1230-toss-strange-coins](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1230-toss-strange-coins) |
@@ -2326,6 +2327,7 @@
 | [1150-check-if-a-number-is-majority-element-in-a-sorted-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1150-check-if-a-number-is-majority-element-in-a-sorted-array) |
 | [1182-shortest-distance-to-target-color](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1182-shortest-distance-to-target-color) |
 | [1198-find-smallest-common-element-in-all-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1198-find-smallest-common-element-in-all-rows) |
+| [1201-ugly-number-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1201-ugly-number-iii) |
 | [1213-intersection-of-three-sorted-arrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1213-intersection-of-three-sorted-arrays) |
 | [1214-two-sum-bsts](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1214-two-sum-bsts) |
 | [1231-divide-chocolate](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1231-divide-chocolate) |
@@ -2658,6 +2660,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1201-ugly-number-iii) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/2001-3000/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2818-apply-operations-to-maximize-score](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/2001-3000/2818-apply-operations-to-maximize-score) |
 | [2862-maximum-element-sum-of-a-complete-subset-of-indices](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/2001-3000/2862-maximum-element-sum-of-a-complete-subset-of-indices) |
@@ -3308,6 +3311,7 @@
 |  |
 | ------- |
 | [0634-find-the-derangement-of-an-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/0634-find-the-derangement-of-an-array) |
+| [1201-ugly-number-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1201-ugly-number-iii) |
 | [2928-distribute-candies-among-children-i](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/2001-3000/2928-distribute-candies-among-children-i) |
 | [2929-distribute-candies-among-children-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/2001-3000/2929-distribute-candies-among-children-ii) |
 | [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/2001-3000/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
@@ -4541,6 +4545,7 @@
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1201-ugly-number-iii) |
 | [2436-minimum-split-into-subarrays-with-gcd-greater-than-one](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2436-minimum-split-into-subarrays-with-gcd-greater-than-one) |
 | [2941-maximum-gcd-sum-of-a-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2941-maximum-gcd-sum-of-a-subarray) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -4564,6 +4569,7 @@
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1201-ugly-number-iii) |
 | [2941-maximum-gcd-sum-of-a-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2941-maximum-gcd-sum-of-a-subarray) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Sieve Theory
@@ -4589,5 +4595,10 @@
 ## Least Common Multiple
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1201-ugly-number-iii) |
 | [3334-find-the-maximum-factor-score-of-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3334-find-the-maximum-factor-score-of-array) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
