@@ -835,6 +835,7 @@
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3745-maximize-expression-of-three-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3745-maximize-expression-of-three-elements) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3765-complete-prime-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3765-complete-prime-number) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
@@ -1517,6 +1518,7 @@
 | [3757-number-of-effective-subsequences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3757-number-of-effective-subsequences) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3762-minimum-operations-to-equalize-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3762-minimum-operations-to-equalize-subarrays) |
+| [3765-complete-prime-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3765-complete-prime-number) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3792-sum-of-increasing-product-blocks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3792-sum-of-increasing-product-blocks) |
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
@@ -2753,6 +2755,7 @@
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3671-sum-of-beautiful-subsequences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3671-sum-of-beautiful-subsequences) |
 | [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
+| [3765-complete-prime-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3765-complete-prime-number) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
 | [4037-maximum-valid-split-positions-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4037-maximum-valid-split-positions-ii) |
