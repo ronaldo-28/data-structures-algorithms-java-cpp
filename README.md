@@ -742,6 +742,7 @@
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
+| [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -1293,6 +1294,7 @@
 | [3769-sort-integers-by-binary-reflection](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3769-sort-integers-by-binary-reflection) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3776-minimum-moves-to-balance-circular-array) |
+| [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -2384,6 +2386,7 @@
 | [3763-maximum-total-sum-with-threshold-constraints](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3763-maximum-total-sum-with-threshold-constraints) |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3767-maximize-points-after-choosing-k-tasks) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3776-minimum-moves-to-balance-circular-array) |
+| [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -3038,6 +3041,7 @@
 | [3711-maximum-transactions-without-negative-balance](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3711-maximum-transactions-without-negative-balance) |
 | [3763-maximum-total-sum-with-threshold-constraints](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3763-maximum-total-sum-with-threshold-constraints) |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3767-maximize-points-after-choosing-k-tasks) |
+| [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
