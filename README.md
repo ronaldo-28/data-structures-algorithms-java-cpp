@@ -741,6 +741,7 @@
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3776-minimum-moves-to-balance-circular-array) |
+| [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -1107,6 +1108,7 @@
 | [3760-maximum-substrings-with-distinct-start](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3773-maximum-number-of-equal-length-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3773-maximum-number-of-equal-length-runs) |
+| [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
 | [3822-design-order-management-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3822-design-order-management-system) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
