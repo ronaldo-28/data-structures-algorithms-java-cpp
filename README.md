@@ -1922,6 +1922,7 @@
 | [3760-maximum-substrings-with-distinct-start](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3773-maximum-number-of-equal-length-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3773-maximum-number-of-equal-length-runs) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3777-minimum-deletions-to-make-alternating-substring](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3777-minimum-deletions-to-make-alternating-substring) |
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -3781,6 +3782,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3762-minimum-operations-to-equalize-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3768-minimum-inversion-count-in-subarrays-of-fixed-length](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3768-minimum-inversion-count-in-subarrays-of-fixed-length) |
+| [3777-minimum-deletions-to-make-alternating-substring](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3777-minimum-deletions-to-make-alternating-substring) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [4033-valid-k-unique-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4033-valid-k-unique-subarrays-i) |
