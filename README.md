@@ -740,6 +740,7 @@
 | [3771-total-score-of-dungeon-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3771-total-score-of-dungeon-runs) |
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3776-minimum-moves-to-balance-circular-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -1289,6 +1290,7 @@
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3767-maximize-points-after-choosing-k-tasks) |
 | [3769-sort-integers-by-binary-reflection](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3769-sort-integers-by-binary-reflection) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3776-minimum-moves-to-balance-circular-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -2378,6 +2380,7 @@
 | [3752-lexicographically-smallest-negated-permutation-that-sums-to-target](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3752-lexicographically-smallest-negated-permutation-that-sums-to-target) |
 | [3763-maximum-total-sum-with-threshold-constraints](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3763-maximum-total-sum-with-threshold-constraints) |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3767-maximize-points-after-choosing-k-tasks) |
+| [3776-minimum-moves-to-balance-circular-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
