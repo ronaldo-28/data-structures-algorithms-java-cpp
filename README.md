@@ -1115,6 +1115,7 @@
 | [3773-maximum-number-of-equal-length-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3773-maximum-number-of-equal-length-runs) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
+| [3790-smallest-all-ones-multiple](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3790-smallest-all-ones-multiple) |
 | [3822-design-order-management-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3822-design-order-management-system) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
@@ -1545,6 +1546,7 @@
 | [3782-last-remaining-integer-after-alternating-deletion-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3782-last-remaining-integer-after-alternating-deletion-operations) |
 | [3783-mirror-distance-of-an-integer](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3783-mirror-distance-of-an-integer) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3790-smallest-all-ones-multiple](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3790-smallest-all-ones-multiple) |
 | [3792-sum-of-increasing-product-blocks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3792-sum-of-increasing-product-blocks) |
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
