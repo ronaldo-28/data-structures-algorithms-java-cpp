@@ -1537,6 +1537,7 @@
 | [3762-minimum-operations-to-equalize-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3762-minimum-operations-to-equalize-subarrays) |
 | [3765-complete-prime-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3765-complete-prime-number) |
 | [3770-largest-prime-from-consecutive-prime-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
+| [3782-last-remaining-integer-after-alternating-deletion-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3782-last-remaining-integer-after-alternating-deletion-operations) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3792-sum-of-increasing-product-blocks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3792-sum-of-increasing-product-blocks) |
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
@@ -4134,6 +4135,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3483-unique-3-digit-even-numbers) |
 | [3565-sequential-grid-path-cover](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3565-sequential-grid-path-cover) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3566-partition-array-into-two-equal-product-subsets) |
+| [3782-last-remaining-integer-after-alternating-deletion-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3782-last-remaining-integer-after-alternating-deletion-operations) |
 ## Iterator
 |  |
 | ------- |
