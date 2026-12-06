@@ -744,6 +744,7 @@
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
 | [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
+| [3786-total-sum-of-interaction-cost-in-tree-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3786-total-sum-of-interaction-cost-in-tree-groups) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -2609,6 +2610,7 @@
 | [3590-kth-smallest-path-xor-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3590-kth-smallest-path-xor-sum) |
 | [3593-minimum-increments-to-equalize-leaf-paths](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3593-minimum-increments-to-equalize-leaf-paths) |
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3772-maximum-subgraph-score-in-a-tree) |
+| [3786-total-sum-of-interaction-cost-in-tree-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3786-total-sum-of-interaction-cost-in-tree-groups) |
 | [3787-find-diameter-endpoints-of-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3787-find-diameter-endpoints-of-a-tree) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
@@ -2728,6 +2730,7 @@
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3710-maximum-partition-factor](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3710-maximum-partition-factor) |
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3772-maximum-subgraph-score-in-a-tree) |
+| [3786-total-sum-of-interaction-cost-in-tree-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3786-total-sum-of-interaction-cost-in-tree-groups) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
 | [3949-subtree-inversion-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3949-subtree-inversion-sum-ii) |
