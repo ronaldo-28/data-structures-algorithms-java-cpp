@@ -748,6 +748,7 @@
 | [3788-maximum-score-of-a-split](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3788-maximum-score-of-a-split) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 | [3796-find-maximum-value-in-a-constrained-sequence](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3796-find-maximum-value-in-a-constrained-sequence) |
+| [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -853,6 +854,7 @@
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3765-complete-prime-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3765-complete-prime-number) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
+| [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
@@ -1304,6 +1306,7 @@
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3776-minimum-moves-to-balance-circular-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3776-minimum-moves-to-balance-circular-array) |
 | [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
+| [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -1943,6 +1946,7 @@
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3794-reverse-string-prefix](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3794-reverse-string-prefix) |
 | [3798-largest-even-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3798-largest-even-number) |
+| [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -3609,6 +3613,7 @@
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3437-permutations-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3437-permutations-iii) |
 | [3646-next-special-palindrome-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3646-next-special-palindrome-number) |
+| [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 ## Bitmask
 |  |
 | ------- |
