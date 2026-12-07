@@ -746,6 +746,7 @@
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3786-total-sum-of-interaction-cost-in-tree-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3786-total-sum-of-interaction-cost-in-tree-groups) |
 | [3788-maximum-score-of-a-split](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3788-maximum-score-of-a-split) |
+| [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -1116,6 +1117,7 @@
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3790-smallest-all-ones-multiple](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3790-smallest-all-ones-multiple) |
+| [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 | [3822-design-order-management-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3822-design-order-management-system) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
@@ -2015,6 +2017,7 @@
 | [3672-sum-of-weighted-modes-in-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3672-sum-of-weighted-modes-in-subarrays) |
 | [3679-minimum-discards-to-balance-inventory](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3679-minimum-discards-to-balance-inventory) |
 | [3768-minimum-inversion-count-in-subarrays-of-fixed-length](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3768-minimum-inversion-count-in-subarrays-of-fixed-length) |
+| [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
