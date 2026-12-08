@@ -278,6 +278,7 @@
 | [2219-maximum-sum-score-of-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2219-maximum-sum-score-of-array) |
 | [2229-check-if-an-array-is-consecutive](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2229-check-if-an-array-is-consecutive) |
 | [2237-count-positions-on-street-with-required-brightness](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2237-count-positions-on-street-with-required-brightness) |
+| [2256-minimum-average-difference](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2256-minimum-average-difference) |
 | [2263-make-array-non-decreasing-or-non-increasing](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2263-make-array-non-decreasing-or-non-increasing) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2277-closest-node-to-path-in-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2277-closest-node-to-path-in-tree) |
@@ -3513,6 +3514,7 @@
 | [2083-substrings-that-begin-and-end-with-the-same-letter](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2083-substrings-that-begin-and-end-with-the-same-letter) |
 | [2219-maximum-sum-score-of-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2219-maximum-sum-score-of-array) |
 | [2237-count-positions-on-street-with-required-brightness](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2237-count-positions-on-street-with-required-brightness) |
+| [2256-minimum-average-difference](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2256-minimum-average-difference) |
 | [2489-number-of-substrings-with-fixed-ratio](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2489-number-of-substrings-with-fixed-ratio) |
 | [2505-bitwise-or-of-all-subsequence-sums](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2505-bitwise-or-of-all-subsequence-sums) |
 | [2819-minimum-relative-loss-after-buying-chocolates](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/2819-minimum-relative-loss-after-buying-chocolates) |
