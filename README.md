@@ -752,6 +752,7 @@
 | [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3804-number-of-centered-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3804-number-of-centered-subarrays) |
+| [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -1127,6 +1128,7 @@
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 | [3803-count-residue-prefixes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3803-count-residue-prefixes) |
 | [3804-number-of-centered-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3804-number-of-centered-subarrays) |
+| [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3822-design-order-management-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3822-design-order-management-system) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
@@ -1560,6 +1562,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3790-smallest-all-ones-multiple](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3790-smallest-all-ones-multiple) |
 | [3792-sum-of-increasing-product-blocks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3792-sum-of-increasing-product-blocks) |
+| [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
@@ -1955,6 +1958,7 @@
 | [3798-largest-even-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3798-largest-even-number) |
 | [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 | [3803-count-residue-prefixes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3803-count-residue-prefixes) |
+| [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -3366,6 +3370,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3773-maximum-number-of-equal-length-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3773-maximum-number-of-equal-length-runs) |
+| [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
