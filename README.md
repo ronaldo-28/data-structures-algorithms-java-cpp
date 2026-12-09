@@ -755,6 +755,7 @@
 | [3804-number-of-centered-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3804-number-of-centered-subarrays) |
 | [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
+| [3814-maximum-capacity-within-budget](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3814-maximum-capacity-within-budget) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -1319,6 +1320,7 @@
 | [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 | [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
+| [3814-maximum-capacity-within-budget](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3814-maximum-capacity-within-budget) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -2564,6 +2566,7 @@
 | [3771-total-score-of-dungeon-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3771-total-score-of-dungeon-runs) |
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3807-minimum-cost-to-repair-edges-to-traverse-a-graph](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3807-minimum-cost-to-repair-edges-to-traverse-a-graph) |
+| [3814-maximum-capacity-within-budget](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3814-maximum-capacity-within-budget) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii) |
@@ -3468,6 +3471,7 @@
 | [3775-reverse-words-with-same-vowel-count](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3794-reverse-string-prefix](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3794-reverse-string-prefix) |
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
+| [3814-maximum-capacity-within-budget](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3814-maximum-capacity-within-budget) |
 | [3865-reverse-k-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3865-reverse-k-subarrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3884-first-matching-character-from-both-ends) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
