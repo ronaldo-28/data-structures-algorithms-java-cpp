@@ -2658,6 +2658,7 @@
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3786-total-sum-of-interaction-cost-in-tree-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3786-total-sum-of-interaction-cost-in-tree-groups) |
 | [3787-find-diameter-endpoints-of-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3787-find-diameter-endpoints-of-a-tree) |
+| [3820-pythagorean-distance-nodes-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3820-pythagorean-distance-nodes-in-a-tree) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
 | [3902-zigzag-level-sum-of-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3902-zigzag-level-sum-of-binary-tree) |
@@ -2993,6 +2994,7 @@
 | [3710-maximum-partition-factor](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3710-maximum-partition-factor) |
 | [3787-find-diameter-endpoints-of-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3787-find-diameter-endpoints-of-a-tree) |
 | [3807-minimum-cost-to-repair-edges-to-traverse-a-graph](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3807-minimum-cost-to-repair-edges-to-traverse-a-graph) |
+| [3820-pythagorean-distance-nodes-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3820-pythagorean-distance-nodes-in-a-tree) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [3902-zigzag-level-sum-of-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3902-zigzag-level-sum-of-binary-tree) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
