@@ -1,4 +1,4 @@
-=class Solution {
+class Solution {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
         boolean[][] allowed = new boolean[128][128];
         for (char[] mapping : mappings) {
