@@ -756,6 +756,7 @@
 | [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3814-maximum-capacity-within-budget](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3814-maximum-capacity-within-budget) |
+| [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3818-minimum-prefix-removal-to-make-array-strictly-increasing) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
