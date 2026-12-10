@@ -759,6 +759,7 @@
 | [3814-maximum-capacity-within-budget](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3814-maximum-capacity-within-budget) |
 | [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3818-minimum-prefix-removal-to-make-array-strictly-increasing) |
 | [3819-rotate-non-negative-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3819-rotate-non-negative-elements) |
+| [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -2278,6 +2279,7 @@
 | [3772-maximum-subgraph-score-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3772-maximum-subgraph-score-in-a-tree) |
 | [3791-number-of-balanced-integers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3791-number-of-balanced-integers-in-a-range) |
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
+| [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
@@ -2574,6 +2576,7 @@
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3807-minimum-cost-to-repair-edges-to-traverse-a-graph](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3807-minimum-cost-to-repair-edges-to-traverse-a-graph) |
 | [3814-maximum-capacity-within-budget](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3814-maximum-capacity-within-budget) |
+| [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii) |
@@ -3621,6 +3624,7 @@
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3771-total-score-of-dungeon-runs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3771-total-score-of-dungeon-runs) |
 | [3788-maximum-score-of-a-split](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3788-maximum-score-of-a-split) |
+| [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
@@ -3956,6 +3960,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3589-count-prime-gap-balanced-subarrays) |
+| [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -3966,6 +3971,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3589-count-prime-gap-balanced-subarrays) |
+| [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 ## Minimax
 |  |
 | ------- |
@@ -4684,6 +4690,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3749-evaluate-valid-expressions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3749-evaluate-valid-expressions) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3759-count-elements-with-at-least-k-greater-values) |
+| [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
