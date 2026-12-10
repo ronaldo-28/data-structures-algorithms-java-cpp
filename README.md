@@ -1575,6 +1575,7 @@
 | [3792-sum-of-increasing-product-blocks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3792-sum-of-increasing-product-blocks) |
 | [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
+| [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
@@ -1697,6 +1698,7 @@
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
+| [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
@@ -3523,6 +3525,7 @@
 | [3621-number-of-integers-with-popcount-depth-equal-to-k-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3621-number-of-integers-with-popcount-depth-equal-to-k-i) |
 | [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3757-number-of-effective-subsequences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3757-number-of-effective-subsequences) |
+| [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 ## Prefix Sum
 |  |
