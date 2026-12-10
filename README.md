@@ -867,6 +867,7 @@
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 | [3804-number-of-centered-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3804-number-of-centered-subarrays) |
+| [3827-count-monobit-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3827-count-monobit-integers) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
@@ -1700,6 +1701,7 @@
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
+| [3827-count-monobit-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3827-count-monobit-integers) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
