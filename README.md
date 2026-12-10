@@ -1142,6 +1142,7 @@
 | [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3815-design-auction-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3815-design-auction-system) |
 | [3822-design-order-management-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3822-design-order-management-system) |
+| [3829-design-ride-sharing-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3829-design-ride-sharing-system) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
@@ -3966,6 +3967,7 @@
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
+| [3829-design-ride-sharing-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3829-design-ride-sharing-system) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -4193,6 +4195,7 @@
 | [3391-design-a-3d-binary-matrix-with-efficient-layer-tracking](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3391-design-a-3d-binary-matrix-with-efficient-layer-tracking) |
 | [3815-design-auction-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3815-design-auction-system) |
 | [3822-design-order-management-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3822-design-order-management-system) |
+| [3829-design-ride-sharing-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3829-design-ride-sharing-system) |
 ## Data Stream
 |  |
 | ------- |
@@ -4205,6 +4208,7 @@
 | [1429-first-unique-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1429-first-unique-number) |
 | [1500-design-a-file-sharing-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1500-design-a-file-sharing-system) |
 | [3369-design-an-array-statistics-tracker](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3369-design-an-array-statistics-tracker) |
+| [3829-design-ride-sharing-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3829-design-ride-sharing-system) |
 ## Recursion
 |  |
 | ------- |
