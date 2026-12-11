@@ -767,6 +767,7 @@
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 | [3836-maximum-score-using-exactly-k-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
+| [3838-weighted-word-mapping](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3838-weighted-word-mapping) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3865-reverse-k-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3865-reverse-k-subarrays) |
@@ -1992,6 +1993,7 @@
 | [3805-count-caesar-cipher-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3805-count-caesar-cipher-pairs) |
 | [3813-vowel-consonant-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3813-vowel-consonant-score) |
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
+| [3838-weighted-word-mapping](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3838-weighted-word-mapping) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3884-first-matching-character-from-both-ends) |
@@ -2943,6 +2945,7 @@
 | [3813-vowel-consonant-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3813-vowel-consonant-score) |
 | [3819-rotate-non-negative-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3819-rotate-non-negative-elements) |
 | [3834-merge-adjacent-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3834-merge-adjacent-equal-elements) |
+| [3838-weighted-word-mapping](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3838-weighted-word-mapping) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [4020-elevator-requests-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4020-elevator-requests-i) |
 | [4039-sum-of-decoded-numbers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4039-sum-of-decoded-numbers) |
