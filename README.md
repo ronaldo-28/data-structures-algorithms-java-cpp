@@ -762,6 +762,7 @@
 | [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3828-final-element-after-subarray-deletions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3828-final-element-after-subarray-deletions) |
 | [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3830-longest-alternating-subarray-after-removing-at-most-one-element) |
+| [3833-count-dominant-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3833-count-dominant-indices) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -872,6 +873,7 @@
 | [3804-number-of-centered-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3804-number-of-centered-subarrays) |
 | [3827-count-monobit-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3827-count-monobit-integers) |
 | [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3830-longest-alternating-subarray-after-removing-at-most-one-element) |
+| [3833-count-dominant-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3833-count-dominant-indices) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
