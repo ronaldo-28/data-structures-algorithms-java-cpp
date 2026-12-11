@@ -764,6 +764,7 @@
 | [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3830-longest-alternating-subarray-after-removing-at-most-one-element) |
 | [3833-count-dominant-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3833-count-dominant-indices) |
 | [3834-merge-adjacent-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3834-merge-adjacent-equal-elements) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -3984,6 +3985,7 @@
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3829-design-ride-sharing-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3829-design-ride-sharing-system) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -3995,6 +3997,7 @@
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Minimax
 |  |
 | ------- |
