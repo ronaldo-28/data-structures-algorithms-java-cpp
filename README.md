@@ -763,6 +763,7 @@
 | [3828-final-element-after-subarray-deletions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3828-final-element-after-subarray-deletions) |
 | [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3830-longest-alternating-subarray-after-removing-at-most-one-element) |
 | [3833-count-dominant-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3833-count-dominant-indices) |
+| [3834-merge-adjacent-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3834-merge-adjacent-equal-elements) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -2938,6 +2939,7 @@
 | [3792-sum-of-increasing-product-blocks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3792-sum-of-increasing-product-blocks) |
 | [3813-vowel-consonant-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3813-vowel-consonant-score) |
 | [3819-rotate-non-negative-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3819-rotate-non-negative-elements) |
+| [3834-merge-adjacent-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3834-merge-adjacent-equal-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [4020-elevator-requests-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4020-elevator-requests-i) |
 | [4039-sum-of-decoded-numbers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4039-sum-of-decoded-numbers) |
@@ -3284,6 +3286,7 @@
 | [3703-remove-k-balanced-substrings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3703-remove-k-balanced-substrings) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3749-evaluate-valid-expressions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3749-evaluate-valid-expressions) |
+| [3834-merge-adjacent-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3834-merge-adjacent-equal-elements) |
 | [4045-count-robot-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4045-count-robot-groups) |
 | [4054-count-shadow-pairs-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4054-count-shadow-pairs-i) |
 ## Ordered Set
