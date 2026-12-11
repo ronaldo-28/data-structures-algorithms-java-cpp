@@ -765,6 +765,7 @@
 | [3833-count-dominant-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3833-count-dominant-indices) |
 | [3834-merge-adjacent-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3834-merge-adjacent-equal-elements) |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
+| [3836-maximum-score-using-exactly-k-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -2296,6 +2297,7 @@
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3801-minimum-cost-to-merge-sorted-lists) |
 | [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3830-longest-alternating-subarray-after-removing-at-most-one-element) |
+| [3836-maximum-score-using-exactly-k-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3836-maximum-score-using-exactly-k-pairs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
