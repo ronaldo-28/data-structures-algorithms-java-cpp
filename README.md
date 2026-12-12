@@ -775,6 +775,7 @@
 | [3842-toggle-light-bulbs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3842-toggle-light-bulbs) |
 | [3843-first-element-with-unique-frequency](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3843-first-element-with-unique-frequency) |
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
+| [3847-find-the-score-difference-in-a-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3847-find-the-score-difference-in-a-game) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3865-reverse-k-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3865-reverse-k-subarrays) |
@@ -2971,6 +2972,7 @@
 | [3834-merge-adjacent-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3834-merge-adjacent-equal-elements) |
 | [3838-weighted-word-mapping](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3842-toggle-light-bulbs) |
+| [3847-find-the-score-difference-in-a-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3847-find-the-score-difference-in-a-game) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [4020-elevator-requests-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4020-elevator-requests-i) |
 | [4039-sum-of-decoded-numbers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4039-sum-of-decoded-numbers) |
