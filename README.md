@@ -772,6 +772,7 @@
 | [3839-number-of-prefix-connected-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3839-number-of-prefix-connected-groups) |
 | [3840-house-robber-v](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3840-house-robber-v) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3842-toggle-light-bulbs) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3865-reverse-k-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3865-reverse-k-subarrays) |
@@ -1158,6 +1159,7 @@
 | [3829-design-ride-sharing-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3829-design-ride-sharing-system) |
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3839-number-of-prefix-connected-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3839-number-of-prefix-connected-groups) |
+| [3842-toggle-light-bulbs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3842-toggle-light-bulbs) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
@@ -1345,6 +1347,7 @@
 | [3799-word-squares-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3799-word-squares-ii) |
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3814-maximum-capacity-within-budget](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3814-maximum-capacity-within-budget) |
+| [3842-toggle-light-bulbs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3842-toggle-light-bulbs) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
@@ -2960,6 +2963,7 @@
 | [3819-rotate-non-negative-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3819-rotate-non-negative-elements) |
 | [3834-merge-adjacent-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3834-merge-adjacent-equal-elements) |
 | [3838-weighted-word-mapping](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [4020-elevator-requests-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4020-elevator-requests-i) |
 | [4039-sum-of-decoded-numbers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4039-sum-of-decoded-numbers) |
