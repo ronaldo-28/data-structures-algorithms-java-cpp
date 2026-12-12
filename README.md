@@ -1605,6 +1605,7 @@
 | [3817-good-indices-in-a-digit-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3817-good-indices-in-a-digit-string) |
 | [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
 | [3828-final-element-after-subarray-deletions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3828-final-element-after-subarray-deletions) |
+| [3848-check-digitorial-permutation](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3848-check-digitorial-permutation) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
@@ -3454,6 +3455,7 @@
 | [3837-delayed-count-of-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3837-delayed-count-of-equal-elements) |
 | [3839-number-of-prefix-connected-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3839-number-of-prefix-connected-groups) |
 | [3843-first-element-with-unique-frequency](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3843-first-element-with-unique-frequency) |
+| [3848-check-digitorial-permutation](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3848-check-digitorial-permutation) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
