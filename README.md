@@ -1733,6 +1733,7 @@
 | [3827-count-monobit-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3827-count-monobit-integers) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
+| [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
@@ -2015,6 +2016,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3844-longest-almost-palindromic-substring](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3844-longest-almost-palindromic-substring) |
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
+| [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -2489,6 +2491,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3796-find-maximum-value-in-a-constrained-sequence](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3796-find-maximum-value-in-a-constrained-sequence) |
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
+| [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
