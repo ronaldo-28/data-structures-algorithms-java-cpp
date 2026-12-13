@@ -780,6 +780,7 @@
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3852-smallest-pair-with-different-frequencies) |
 | [3854-minimum-operations-to-make-array-parity-alternating](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3854-minimum-operations-to-make-array-parity-alternating) |
+| [3858-minimum-bitwise-or-from-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3858-minimum-bitwise-or-from-grid) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3865-reverse-k-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3865-reverse-k-subarrays) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -1742,6 +1743,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
+| [3858-minimum-bitwise-or-from-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3858-minimum-bitwise-or-from-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
@@ -2506,6 +2508,7 @@
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3854-minimum-operations-to-make-array-parity-alternating](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3854-minimum-operations-to-make-array-parity-alternating) |
+| [3858-minimum-bitwise-or-from-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3858-minimum-bitwise-or-from-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
@@ -3276,6 +3279,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3665-twisted-mirror-path-count) |
 | [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3742-maximum-path-score-in-a-grid) |
+| [3858-minimum-bitwise-or-from-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3858-minimum-bitwise-or-from-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
