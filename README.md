@@ -1612,6 +1612,7 @@
 | [3828-final-element-after-subarray-deletions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3828-final-element-after-subarray-deletions) |
 | [3848-check-digitorial-permutation](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3848-check-digitorial-permutation) |
 | [3850-count-sequences-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3850-count-sequences-to-k) |
+| [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
@@ -2909,6 +2910,7 @@
 | [3765-complete-prime-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3765-complete-prime-number) |
 | [3770-largest-prime-from-consecutive-prime-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
 | [3850-count-sequences-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3850-count-sequences-to-k) |
+| [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
@@ -3603,6 +3605,7 @@
 | [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3757-number-of-effective-subsequences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3757-number-of-effective-subsequences) |
 | [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
+| [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 ## Prefix Sum
 |  |
@@ -4779,6 +4782,7 @@
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
