@@ -1613,6 +1613,7 @@
 | [3848-check-digitorial-permutation](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3848-check-digitorial-permutation) |
 | [3850-count-sequences-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3850-count-sequences-to-k) |
 | [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
@@ -2335,6 +2336,7 @@
 | [3840-house-robber-v](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3840-house-robber-v) |
 | [3844-longest-almost-palindromic-substring](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3844-longest-almost-palindromic-substring) |
 | [3850-count-sequences-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3850-count-sequences-to-k) |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
