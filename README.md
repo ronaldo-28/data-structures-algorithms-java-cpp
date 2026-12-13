@@ -781,6 +781,7 @@
 | [3852-smallest-pair-with-different-frequencies](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3852-smallest-pair-with-different-frequencies) |
 | [3854-minimum-operations-to-make-array-parity-alternating](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3854-minimum-operations-to-make-array-parity-alternating) |
 | [3858-minimum-bitwise-or-from-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3858-minimum-bitwise-or-from-grid) |
+| [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3865-reverse-k-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3865-reverse-k-subarrays) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -1172,6 +1173,7 @@
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3852-smallest-pair-with-different-frequencies) |
 | [3853-merge-close-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3853-merge-close-characters) |
+| [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
@@ -2107,6 +2109,7 @@
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
+| [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 | [4044-count-good-cyclic-rotations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4044-count-good-cyclic-rotations) |
@@ -3480,6 +3483,7 @@
 | [3843-first-element-with-unique-frequency](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3843-first-element-with-unique-frequency) |
 | [3848-check-digitorial-permutation](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3848-check-digitorial-permutation) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3852-smallest-pair-with-different-frequencies) |
+| [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
