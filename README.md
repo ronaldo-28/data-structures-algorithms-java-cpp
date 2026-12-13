@@ -779,6 +779,7 @@
 | [3850-count-sequences-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3850-count-sequences-to-k) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3852-smallest-pair-with-different-frequencies) |
+| [3854-minimum-operations-to-make-array-parity-alternating](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3854-minimum-operations-to-make-array-parity-alternating) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3865-reverse-k-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3865-reverse-k-subarrays) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -2500,6 +2501,7 @@
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
+| [3854-minimum-operations-to-make-array-parity-alternating](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3854-minimum-operations-to-make-array-parity-alternating) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
