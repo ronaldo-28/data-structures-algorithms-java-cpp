@@ -2025,6 +2025,7 @@
 | [3846-total-distance-to-type-a-string-using-one-finger](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3846-total-distance-to-type-a-string-using-one-finger) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3853-merge-close-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3853-merge-close-characters) |
+| [3856-trim-trailing-vowels](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3856-trim-trailing-vowels) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
