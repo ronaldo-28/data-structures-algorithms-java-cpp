@@ -787,6 +787,7 @@
 | [3861-minimum-capacity-box](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3861-minimum-capacity-box) |
 | [3862-find-the-smallest-balanced-index](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3862-find-the-smallest-balanced-index) |
 | [3865-reverse-k-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3865-reverse-k-subarrays) |
+| [3866-first-unique-even-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3866-first-unique-even-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -1178,6 +1179,7 @@
 | [3853-merge-close-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3853-merge-close-characters) |
 | [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
+| [3866-first-unique-even-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3866-first-unique-even-element) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -3491,6 +3493,7 @@
 | [3848-check-digitorial-permutation](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3848-check-digitorial-permutation) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3852-smallest-pair-with-different-frequencies) |
 | [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
+| [3866-first-unique-even-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3866-first-unique-even-element) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
