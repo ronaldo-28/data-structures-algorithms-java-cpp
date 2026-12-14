@@ -2036,6 +2036,7 @@
 | [3856-trim-trailing-vowels](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3856-trim-trailing-vowels) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3864-minimum-cost-to-partition-a-binary-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3864-minimum-cost-to-partition-a-binary-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
@@ -3721,6 +3722,7 @@
 | [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 | [3862-find-the-smallest-balanced-index](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3862-find-the-smallest-balanced-index) |
+| [3864-minimum-cost-to-partition-a-binary-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3864-minimum-cost-to-partition-a-binary-string) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
@@ -4801,6 +4803,7 @@
 | [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
+| [3864-minimum-cost-to-partition-a-binary-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3864-minimum-cost-to-partition-a-binary-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
