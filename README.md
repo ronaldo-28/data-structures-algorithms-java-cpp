@@ -789,6 +789,7 @@
 | [3865-reverse-k-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3865-reverse-k-subarrays) |
 | [3866-first-unique-even-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3866-first-unique-even-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
@@ -1180,6 +1181,7 @@
 | [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
 | [3866-first-unique-even-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3866-first-unique-even-element) |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -2520,6 +2522,7 @@
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3854-minimum-operations-to-make-array-parity-alternating](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3854-minimum-operations-to-make-array-parity-alternating) |
 | [3858-minimum-bitwise-or-from-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3858-minimum-bitwise-or-from-grid) |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
@@ -3494,6 +3497,7 @@
 | [3852-smallest-pair-with-different-frequencies](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3852-smallest-pair-with-different-frequencies) |
 | [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
 | [3866-first-unique-even-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3866-first-unique-even-element) |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
