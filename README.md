@@ -2035,6 +2035,7 @@
 | [3853-merge-close-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3853-merge-close-characters) |
 | [3856-trim-trailing-vowels](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3856-trim-trailing-vowels) |
 | [3860-unique-email-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3860-unique-email-groups) |
+| [3863-minimum-operations-to-sort-a-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
