@@ -791,6 +791,7 @@
 | [3866-first-unique-even-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3866-first-unique-even-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
@@ -897,6 +898,7 @@
 | [3827-count-monobit-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3827-count-monobit-integers) |
 | [3830-longest-alternating-subarray-after-removing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3830-longest-alternating-subarray-after-removing-at-most-one-element) |
 | [3833-count-dominant-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3833-count-dominant-indices) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
