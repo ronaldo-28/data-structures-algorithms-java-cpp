@@ -797,6 +797,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3877-minimum-removals-to-achieve-target-xor) |
+| [3878-count-good-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3878-count-good-subarrays) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
@@ -1767,6 +1768,7 @@
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3858-minimum-bitwise-or-from-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3858-minimum-bitwise-or-from-grid) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3877-minimum-removals-to-achieve-target-xor) |
+| [3878-count-good-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3878-count-good-subarrays) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
@@ -3379,6 +3381,7 @@
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3749-evaluate-valid-expressions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3749-evaluate-valid-expressions) |
 | [3834-merge-adjacent-equal-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3834-merge-adjacent-equal-elements) |
+| [3878-count-good-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3878-count-good-subarrays) |
 | [4045-count-robot-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4045-count-robot-groups) |
 | [4054-count-shadow-pairs-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4054-count-shadow-pairs-i) |
 ## Ordered Set
@@ -3441,6 +3444,7 @@
 | [3523-make-array-non-decreasing](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3523-make-array-non-decreasing) |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
 | [3555-smallest-subarray-to-sort-in-every-sliding-window](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3555-smallest-subarray-to-sort-in-every-sliding-window) |
+| [3878-count-good-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3878-count-good-subarrays) |
 | [4045-count-robot-groups](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4045-count-robot-groups) |
 | [4054-count-shadow-pairs-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4054-count-shadow-pairs-i) |
 ## Counting Sort
