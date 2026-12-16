@@ -1642,6 +1642,7 @@
 | [3874-valid-subarrays-with-exactly-one-peak](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3874-valid-subarrays-with-exactly-one-peak) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3881-direction-assignments-with-exactly-k-visible-people](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3881-direction-assignments-with-exactly-k-visible-people) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
@@ -3657,6 +3658,7 @@
 | [3757-number-of-effective-subsequences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3757-number-of-effective-subsequences) |
 | [3821-find-nth-smallest-integer-with-k-one-bits](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3821-find-nth-smallest-integer-with-k-one-bits) |
 | [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
+| [3881-direction-assignments-with-exactly-k-visible-people](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3881-direction-assignments-with-exactly-k-visible-people) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 ## Prefix Sum
 |  |
