@@ -802,6 +802,7 @@
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3883-count-non-decreasing-arrays-with-given-digit-sums](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3883-count-non-decreasing-arrays-with-given-digit-sums) |
 | [3885-design-event-manager](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3885-design-event-manager) |
+| [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
@@ -908,6 +909,7 @@
 | [3833-count-dominant-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3833-count-dominant-indices) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3880-minimum-absolute-difference-between-two-values) |
+| [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
@@ -1383,6 +1385,7 @@
 | [3842-toggle-light-bulbs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3842-toggle-light-bulbs) |
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -1646,6 +1649,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3881-direction-assignments-with-exactly-k-visible-people](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3881-direction-assignments-with-exactly-k-visible-people) |
+| [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
