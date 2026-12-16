@@ -910,6 +910,7 @@
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
+| [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
@@ -1200,6 +1201,7 @@
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
 | [3885-design-event-manager](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3885-design-event-manager) |
 | [3889-mirror-frequency-distance](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3889-mirror-frequency-distance) |
+| [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -1387,6 +1389,7 @@
 | [3851-maximum-requests-without-violating-the-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3851-maximum-requests-without-violating-the-limit) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
+| [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -3539,6 +3542,7 @@
 | [3866-first-unique-even-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3866-first-unique-even-element) |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [3889-mirror-frequency-distance](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3889-mirror-frequency-distance) |
+| [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
