@@ -1199,6 +1199,7 @@
 | [3873-maximum-points-activated-with-one-addition](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3873-maximum-points-activated-with-one-addition) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
 | [3885-design-event-manager](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3885-design-event-manager) |
+| [3889-mirror-frequency-distance](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3889-mirror-frequency-distance) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -2068,6 +2069,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3864-minimum-cost-to-partition-a-binary-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3864-minimum-cost-to-partition-a-binary-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3884-first-matching-character-from-both-ends) |
+| [3889-mirror-frequency-distance](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3889-mirror-frequency-distance) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
 | [4019-merge-close-characters-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4019-merge-close-characters-ii) |
@@ -3536,6 +3538,7 @@
 | [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
 | [3866-first-unique-even-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3866-first-unique-even-element) |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
+| [3889-mirror-frequency-distance](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3889-mirror-frequency-distance) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
