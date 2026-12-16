@@ -800,6 +800,7 @@
 | [3878-count-good-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3878-count-good-subarrays) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3883-count-non-decreasing-arrays-with-given-digit-sums](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3883-count-non-decreasing-arrays-with-given-digit-sums) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
@@ -2374,6 +2375,7 @@
 | [3869-count-fancy-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3869-count-fancy-numbers-in-a-range) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3883-count-non-decreasing-arrays-with-given-digit-sums](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3883-count-non-decreasing-arrays-with-given-digit-sums) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -3758,6 +3760,7 @@
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 | [3862-find-the-smallest-balanced-index](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3862-find-the-smallest-balanced-index) |
 | [3864-minimum-cost-to-partition-a-binary-string](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3864-minimum-cost-to-partition-a-binary-string) |
+| [3883-count-non-decreasing-arrays-with-given-digit-sums](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3883-count-non-decreasing-arrays-with-given-digit-sums) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
