@@ -3156,6 +3156,7 @@
 | [3695-maximize-alternating-sum-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3695-maximize-alternating-sum-using-swaps) |
 | [3710-maximum-partition-factor](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3710-maximum-partition-factor) |
 | [3873-maximum-points-activated-with-one-addition](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3873-maximum-points-activated-with-one-addition) |
+| [3887-incremental-even-weighted-cycle-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3887-incremental-even-weighted-cycle-queries) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -3914,6 +3915,7 @@
 | [3710-maximum-partition-factor](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3710-maximum-partition-factor) |
 | [3787-find-diameter-endpoints-of-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3787-find-diameter-endpoints-of-a-tree) |
 | [3807-minimum-cost-to-repair-edges-to-traverse-a-graph](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3807-minimum-cost-to-repair-edges-to-traverse-a-graph) |
+| [3887-incremental-even-weighted-cycle-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3887-incremental-even-weighted-cycle-queries) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 ## Topological Sort
