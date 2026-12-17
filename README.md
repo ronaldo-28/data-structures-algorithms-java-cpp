@@ -806,6 +806,7 @@
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3891-minimum-increase-to-maximize-special-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3891-minimum-increase-to-maximize-special-indices) |
 | [3892-minimum-operations-to-achieve-at-least-k-peaks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3892-minimum-operations-to-achieve-at-least-k-peaks) |
+| [3895-count-digit-appearances](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3895-count-digit-appearances) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -1658,6 +1659,7 @@
 | [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3894-traffic-signal-color](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3894-traffic-signal-color) |
+| [3895-count-digit-appearances](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3895-count-digit-appearances) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
