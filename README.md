@@ -808,6 +808,7 @@
 | [3892-minimum-operations-to-achieve-at-least-k-peaks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3892-minimum-operations-to-achieve-at-least-k-peaks) |
 | [3895-count-digit-appearances](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3895-count-digit-appearances) |
 | [3897-maximum-value-of-concatenated-binary-segments](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -3350,6 +3351,7 @@
 | [3858-minimum-bitwise-or-from-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3858-minimum-bitwise-or-from-grid) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Stack
@@ -3937,6 +3939,7 @@
 | [3787-find-diameter-endpoints-of-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3787-find-diameter-endpoints-of-a-tree) |
 | [3807-minimum-cost-to-repair-edges-to-traverse-a-graph](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3807-minimum-cost-to-repair-edges-to-traverse-a-graph) |
 | [3887-incremental-even-weighted-cycle-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3887-incremental-even-weighted-cycle-queries) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 ## Topological Sort
