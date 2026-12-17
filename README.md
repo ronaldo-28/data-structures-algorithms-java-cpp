@@ -809,6 +809,7 @@
 | [3895-count-digit-appearances](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3895-count-digit-appearances) |
 | [3897-maximum-value-of-concatenated-binary-segments](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
+| [3899-angles-of-a-triangle](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3899-angles-of-a-triangle) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -1663,6 +1664,7 @@
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3894-traffic-signal-color](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3895-count-digit-appearances) |
+| [3899-angles-of-a-triangle](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3899-angles-of-a-triangle) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -4482,6 +4484,7 @@
 | [3588-find-maximum-area-of-a-triangle](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3588-find-maximum-area-of-a-triangle) |
 | [3623-count-number-of-trapezoids-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3623-count-number-of-trapezoids-i) |
 | [3625-count-number-of-trapezoids-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3625-count-number-of-trapezoids-ii) |
+| [3899-angles-of-a-triangle](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3899-angles-of-a-triangle) |
 ## Shortest Path
 |  |
 | ------- |
