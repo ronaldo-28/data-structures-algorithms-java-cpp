@@ -1671,6 +1671,7 @@
 | [3895-count-digit-appearances](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3895-count-digit-appearances) |
 | [3899-angles-of-a-triangle](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3899-angles-of-a-triangle) |
 | [3901-good-subsequence-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3901-good-subsequence-queries) |
+| [3908-valid-digit-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3908-valid-digit-number) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
