@@ -811,6 +811,7 @@
 | [3897-maximum-value-of-concatenated-binary-segments](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3899-angles-of-a-triangle](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3899-angles-of-a-triangle) |
+| [3901-good-subsequence-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3901-good-subsequence-queries) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -1667,6 +1668,7 @@
 | [3894-traffic-signal-color](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3895-count-digit-appearances) |
 | [3899-angles-of-a-triangle](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3899-angles-of-a-triangle) |
+| [3901-good-subsequence-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3901-good-subsequence-queries) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -2986,6 +2988,7 @@
 | [3850-count-sequences-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3850-count-sequences-to-k) |
 | [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3901-good-subsequence-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3901-good-subsequence-queries) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
 | [4037-maximum-valid-split-positions-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4037-maximum-valid-split-positions-ii) |
@@ -4049,6 +4052,7 @@
 | [3768-minimum-inversion-count-in-subarrays-of-fixed-length](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3768-minimum-inversion-count-in-subarrays-of-fixed-length) |
 | [3777-minimum-deletions-to-make-alternating-substring](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3777-minimum-deletions-to-make-alternating-substring) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3901-good-subsequence-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3901-good-subsequence-queries) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [4033-valid-k-unique-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4033-valid-k-unique-subarrays-i) |
