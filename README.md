@@ -812,6 +812,7 @@
 | [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3899-angles-of-a-triangle](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3899-angles-of-a-triangle) |
 | [3901-good-subsequence-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3901-good-subsequence-queries) |
+| [3903-smallest-stable-index-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3903-smallest-stable-index-i) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -3805,6 +3806,7 @@
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3891-minimum-increase-to-maximize-special-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3891-minimum-increase-to-maximize-special-indices) |
 | [3900-longest-balanced-substring-after-one-swap](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3900-longest-balanced-substring-after-one-swap) |
+| [3903-smallest-stable-index-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3903-smallest-stable-index-i) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
