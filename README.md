@@ -815,6 +815,7 @@
 | [3903-smallest-stable-index-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3904-smallest-stable-index-ii) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3909-compare-sums-of-bitonic-parts) |
+| [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -922,6 +923,7 @@
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
+| [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
@@ -1802,6 +1804,7 @@
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 | [3878-count-good-subarrays](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3878-count-good-subarrays) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4027-elevator-requests-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4027-elevator-requests-iii) |
@@ -2926,6 +2929,7 @@
 | [3831-median-of-a-binary-search-tree-level](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
+| [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 | [3949-subtree-inversion-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3949-subtree-inversion-sum-ii) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
@@ -3156,6 +3160,7 @@
 | [3820-pythagorean-distance-nodes-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3820-pythagorean-distance-nodes-in-a-tree) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [3902-zigzag-level-sum-of-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3902-zigzag-level-sum-of-binary-tree) |
+| [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 ## Union-Find
 |  |
@@ -3189,6 +3194,7 @@
 | [3710-maximum-partition-factor](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3710-maximum-partition-factor) |
 | [3873-maximum-points-activated-with-one-addition](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3873-maximum-points-activated-with-one-addition) |
 | [3887-incremental-even-weighted-cycle-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3887-incremental-even-weighted-cycle-queries) |
+| [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -3957,6 +3963,7 @@
 | [3807-minimum-cost-to-repair-edges-to-traverse-a-graph](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3807-minimum-cost-to-repair-edges-to-traverse-a-graph) |
 | [3887-incremental-even-weighted-cycle-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3887-incremental-even-weighted-cycle-queries) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
+| [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 ## Topological Sort
