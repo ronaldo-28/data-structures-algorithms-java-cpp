@@ -820,6 +820,7 @@
 | [3911-k-th-smallest-remaining-even-integer-in-subarray-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3911-k-th-smallest-remaining-even-integer-in-subarray-queries) |
 | [3912-valid-elements-in-an-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3912-valid-elements-in-an-array) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
+| [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -2418,6 +2419,7 @@
 | [3883-count-non-decreasing-arrays-with-given-digit-sums](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3883-count-non-decreasing-arrays-with-given-digit-sums) |
 | [3891-minimum-increase-to-maximize-special-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3891-minimum-increase-to-maximize-special-indices) |
 | [3892-minimum-operations-to-achieve-at-least-k-peaks](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3892-minimum-operations-to-achieve-at-least-k-peaks) |
+| [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -4074,6 +4076,7 @@
 | [3777-minimum-deletions-to-make-alternating-substring](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3777-minimum-deletions-to-make-alternating-substring) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3901-good-subsequence-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3901-good-subsequence-queries) |
+| [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [4033-valid-k-unique-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4033-valid-k-unique-subarrays-i) |
