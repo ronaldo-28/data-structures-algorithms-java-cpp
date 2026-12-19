@@ -818,6 +818,7 @@
 | [3909-compare-sums-of-bitonic-parts](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3909-compare-sums-of-bitonic-parts) |
 | [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 | [3911-k-th-smallest-remaining-even-integer-in-subarray-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3911-k-th-smallest-remaining-even-integer-in-subarray-queries) |
+| [3912-valid-elements-in-an-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3912-valid-elements-in-an-array) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
