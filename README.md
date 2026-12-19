@@ -821,6 +821,7 @@
 | [3912-valid-elements-in-an-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3912-valid-elements-in-an-array) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
+| [3917-count-indices-with-opposite-parity](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3917-count-indices-with-opposite-parity) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
