@@ -822,6 +822,7 @@
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
 | [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [3917-count-indices-with-opposite-parity](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3917-count-indices-with-opposite-parity) |
+| [3920-maximize-fixed-points-after-deletions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3920-maximize-fixed-points-after-deletions) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -1411,6 +1412,7 @@
 | [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3897-maximum-value-of-concatenated-binary-segments](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
+| [3920-maximize-fixed-points-after-deletions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3920-maximize-fixed-points-after-deletions) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -2727,6 +2729,7 @@
 | [3814-maximum-capacity-within-budget](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3814-maximum-capacity-within-budget) |
 | [3826-minimum-partition-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3826-minimum-partition-score) |
 | [3911-k-th-smallest-remaining-even-integer-in-subarray-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3911-k-th-smallest-remaining-even-integer-in-subarray-queries) |
+| [3920-maximize-fixed-points-after-deletions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3920-maximize-fixed-points-after-deletions) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii) |
