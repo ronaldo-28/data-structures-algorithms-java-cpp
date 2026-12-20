@@ -827,6 +827,7 @@
 | [3921-score-validator](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3921-score-validator) |
 | [3923-minimum-generations-to-target-point](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3923-minimum-generations-to-target-point) |
 | [3925-concatenate-array-with-reverse](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3925-concatenate-array-with-reverse) |
+| [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -1228,6 +1229,7 @@
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3900-longest-balanced-substring-after-one-swap](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3900-longest-balanced-substring-after-one-swap) |
 | [3923-minimum-generations-to-target-point](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3923-minimum-generations-to-target-point) |
+| [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -2113,6 +2115,7 @@
 | [3900-longest-balanced-substring-after-one-swap](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3900-longest-balanced-substring-after-one-swap) |
 | [3921-score-validator](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3921-score-validator) |
 | [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
+| [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
 | [4019-merge-close-characters-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4019-merge-close-characters-ii) |
@@ -3606,6 +3609,7 @@
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [3889-mirror-frequency-distance](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3889-mirror-frequency-distance) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
+| [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
