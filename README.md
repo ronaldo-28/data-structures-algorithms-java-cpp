@@ -2109,6 +2109,7 @@
 | [3894-traffic-signal-color](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3894-traffic-signal-color) |
 | [3900-longest-balanced-substring-after-one-swap](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3900-longest-balanced-substring-after-one-swap) |
 | [3921-score-validator](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3921-score-validator) |
+| [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
 | [4019-merge-close-characters-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4019-merge-close-characters-ii) |
