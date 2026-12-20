@@ -823,6 +823,7 @@
 | [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [3917-count-indices-with-opposite-parity](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3917-count-indices-with-opposite-parity) |
 | [3920-maximize-fixed-points-after-deletions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3920-maximize-fixed-points-after-deletions) |
+| [3921-score-validator](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3921-score-validator) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -2106,6 +2107,7 @@
 | [3889-mirror-frequency-distance](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3889-mirror-frequency-distance) |
 | [3894-traffic-signal-color](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3894-traffic-signal-color) |
 | [3900-longest-balanced-substring-after-one-swap](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3900-longest-balanced-substring-after-one-swap) |
+| [3921-score-validator](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3921-score-validator) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
 | [4019-merge-close-characters-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4019-merge-close-characters-ii) |
@@ -3092,6 +3094,7 @@
 | [3853-merge-close-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3853-merge-close-characters) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3894-traffic-signal-color) |
+| [3921-score-validator](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3921-score-validator) |
 | [4020-elevator-requests-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4020-elevator-requests-i) |
 | [4039-sum-of-decoded-numbers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4039-sum-of-decoded-numbers) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4052-cyclically-shift-rows-and-columns) |
