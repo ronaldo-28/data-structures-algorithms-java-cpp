@@ -828,6 +828,7 @@
 | [3923-minimum-generations-to-target-point](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3923-minimum-generations-to-target-point) |
 | [3925-concatenate-array-with-reverse](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3925-concatenate-array-with-reverse) |
 | [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
+| [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -1230,6 +1231,7 @@
 | [3900-longest-balanced-substring-after-one-swap](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3900-longest-balanced-substring-after-one-swap) |
 | [3923-minimum-generations-to-target-point](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3923-minimum-generations-to-target-point) |
 | [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
+| [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
@@ -1692,6 +1694,7 @@
 | [3908-valid-digit-number](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3908-valid-digit-number) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
+| [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3958-minimum-cost-to-split-into-ones-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3958-minimum-cost-to-split-into-ones-ii) |
@@ -2607,6 +2610,7 @@
 | [3891-minimum-increase-to-maximize-special-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3891-minimum-increase-to-maximize-special-indices) |
 | [3897-maximum-value-of-concatenated-binary-segments](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3914-minimum-operations-to-make-array-non-decreasing](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3914-minimum-operations-to-make-array-non-decreasing) |
+| [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
@@ -3023,6 +3027,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3901-good-subsequence-queries](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3901-good-subsequence-queries) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
+| [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
 | [4037-maximum-valid-split-positions-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4037-maximum-valid-split-positions-ii) |
