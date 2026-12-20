@@ -1,42 +1,46 @@
+
 class Solution {
     public long subArrayRanges(int[] nums) {
+
         int n = nums.length;
 
-        long sumMin = 0;
         long sumMax = 0;
+        long sumMin = 0;
 
-        // MIN contribution
+        // Calculate contribution of maximum elements
         for (int i = 0; i < n; i++) {
-            int countLeft = 1;
-            for (int j = i - 1; j >= 0; j--) {
-                if (nums[j] > nums[i]) countLeft++;
-                else break;
+
+            int left = i - 1;
+            while (left >= 0 && nums[left] <= nums[i]) {
+                left--;
             }
 
-            int countRight = 1;
-            for (int j = i + 1; j < n; j++) {
-                if (nums[j] >= nums[i]) countRight++;
-                else break;
+            int right = i + 1;
+            while (right < n && nums[right] < nums[i]) {
+                right++;
             }
 
-            sumMin += (long) countLeft * countRight * nums[i];
+            long count = (long)(i - left) * (right - i);
+
+            sumMax += count * nums[i];
         }
 
-        // MAX contribution
+        // Calculate contribution of minimum elements
         for (int i = 0; i < n; i++) {
-            int countLeft = 1;
-            for (int j = i - 1; j >= 0; j--) {
-                if (nums[j] < nums[i]) countLeft++;
-                else break;
+
+            int left = i - 1;
+            while (left >= 0 && nums[left] >= nums[i]) {
+                left--;
             }
 
-            int countRight = 1;
-            for (int j = i + 1; j < n; j++) {
-                if (nums[j] <= nums[i]) countRight++;
-                else break;
+            int right = i + 1;
+            while (right < n && nums[right] > nums[i]) {
+                right++;
             }
 
-            sumMax += (long) countLeft * countRight * nums[i];
+            long count = (long)(i - left) * (right - i);
+
+            sumMin += count * nums[i];
         }
 
         return sumMax - sumMin;
