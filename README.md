@@ -829,6 +829,7 @@
 | [3925-concatenate-array-with-reverse](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3925-concatenate-array-with-reverse) |
 | [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
 | [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
+| [3928-minimum-cost-to-buy-apples-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
@@ -3305,6 +3306,7 @@
 | [3780-maximum-sum-of-three-numbers-divisible-by-three](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3780-maximum-sum-of-three-numbers-divisible-by-three) |
 | [3815-design-auction-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3815-design-auction-system) |
 | [3885-design-event-manager](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3885-design-event-manager) |
+| [3928-minimum-cost-to-buy-apples-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -4004,6 +4006,7 @@
 | [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
+| [3928-minimum-cost-to-buy-apples-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 ## Topological Sort
@@ -4568,6 +4571,7 @@
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3620-network-recovery-pathways](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3620-network-recovery-pathways) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3650-minimum-cost-path-with-edge-reversals) |
+| [3928-minimum-cost-to-buy-apples-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Dijkstra's Algorithm
 |  |
