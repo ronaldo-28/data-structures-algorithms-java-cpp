@@ -838,6 +838,7 @@
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
+| [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -2450,6 +2451,7 @@
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
+| [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3949-subtree-inversion-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3949-subtree-inversion-sum-ii) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
@@ -2850,6 +2852,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
 | [3902-zigzag-level-sum-of-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3902-zigzag-level-sum-of-binary-tree) |
+| [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
 | [3949-subtree-inversion-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3949-subtree-inversion-sum-ii) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
@@ -2971,6 +2974,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3879-maximum-distinct-path-sum-in-a-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3879-maximum-distinct-path-sum-in-a-binary-tree) |
 | [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
+| [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
 | [3949-subtree-inversion-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3949-subtree-inversion-sum-ii) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
