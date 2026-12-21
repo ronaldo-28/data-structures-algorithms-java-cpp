@@ -836,6 +836,7 @@
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -940,6 +941,7 @@
 | [3886-sum-of-sortable-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3886-sum-of-sortable-integers) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
+| [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
