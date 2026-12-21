@@ -2121,6 +2121,7 @@
 | [3921-score-validator](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3921-score-validator) |
 | [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
 | [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
+| [3931-check-adjacent-digit-differences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3931-check-adjacent-digit-differences) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
 | [4019-merge-close-characters-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4019-merge-close-characters-ii) |
