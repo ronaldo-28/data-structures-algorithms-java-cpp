@@ -1697,6 +1697,7 @@
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
+| [3932-count-k-th-roots-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3932-count-k-th-roots-in-a-range) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3958-minimum-cost-to-split-into-ones-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3958-minimum-cost-to-split-into-ones-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
@@ -2750,6 +2751,7 @@
 | [3920-maximize-fixed-points-after-deletions](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3920-maximize-fixed-points-after-deletions) |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
+| [3932-count-k-th-roots-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3932-count-k-th-roots-in-a-range) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii) |
 ## Tree
