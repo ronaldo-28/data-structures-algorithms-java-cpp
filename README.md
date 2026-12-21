@@ -837,6 +837,7 @@
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
+| [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -2448,6 +2449,7 @@
 | [3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k) |
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
+| [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3949-subtree-inversion-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3949-subtree-inversion-sum-ii) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
@@ -3418,6 +3420,7 @@
 | [3888-minimum-operations-to-make-all-grid-elements-equal](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3888-minimum-operations-to-make-all-grid-elements-equal) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3933-largest-local-values-in-a-matrix-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3933-largest-local-values-in-a-matrix-ii) |
+| [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Stack
@@ -3872,6 +3875,7 @@
 | [3916-number-of-zigzag-arrays-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3916-number-of-zigzag-arrays-iii) |
 | [3929-minimum-partition-score-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3929-minimum-partition-score-ii) |
 | [3933-largest-local-values-in-a-matrix-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3933-largest-local-values-in-a-matrix-ii) |
+| [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [4033-valid-k-unique-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4033-valid-k-unique-subarrays-i) |
 | [4044-count-good-cyclic-rotations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4044-count-good-cyclic-rotations) |
