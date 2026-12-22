@@ -845,6 +845,7 @@
 | [3944-minimum-operations-to-make-array-modulo-alternating-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3944-minimum-operations-to-make-array-modulo-alternating-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3948-lexicographically-maximum-mex-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3948-lexicographically-maximum-mex-array) |
 | [3949-subtree-inversion-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3949-subtree-inversion-sum-ii) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
@@ -1248,6 +1249,7 @@
 | [3941-password-strength](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3941-password-strength) |
 | [3943-number-of-pairs-after-increment](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3943-number-of-pairs-after-increment) |
 | [3945-digit-frequency-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3945-digit-frequency-score) |
+| [3948-lexicographically-maximum-mex-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3948-lexicographically-maximum-mex-array) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
@@ -2634,6 +2636,7 @@
 | [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3948-lexicographically-maximum-mex-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3948-lexicographically-maximum-mex-array) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 | [4026-maximum-gap-between-stations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4026-maximum-gap-between-stations) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
@@ -4238,6 +4241,7 @@
 | [3829-design-ride-sharing-system](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3829-design-ride-sharing-system) |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 | [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
+| [3948-lexicographically-maximum-mex-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3948-lexicographically-maximum-mex-array) |
 ## Monotonic Queue
 |  |
 | ------- |
