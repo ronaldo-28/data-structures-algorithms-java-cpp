@@ -1243,6 +1243,7 @@
 | [3930-power-update-after-k-th-largest-insertion-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3930-power-update-after-k-th-largest-insertion-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
+| [3941-password-strength](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3941-password-strength) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
@@ -2130,6 +2131,7 @@
 | [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
 | [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
 | [3931-check-adjacent-digit-differences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3931-check-adjacent-digit-differences) |
+| [3941-password-strength](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3941-password-strength) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
 | [4019-merge-close-characters-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4019-merge-close-characters-ii) |
