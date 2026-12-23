@@ -852,6 +852,7 @@
 | [3953-maximum-score-with-co-prime-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3953-maximum-score-with-co-prime-element) |
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
+| [3960-frequency-balance-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3960-frequency-balance-subarray) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
@@ -1259,6 +1260,7 @@
 | [3945-digit-frequency-score](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3945-digit-frequency-score) |
 | [3948-lexicographically-maximum-mex-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3948-lexicographically-maximum-mex-array) |
 | [3953-maximum-score-with-co-prime-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3953-maximum-score-with-co-prime-element) |
+| [3960-frequency-balance-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3960-frequency-balance-subarray) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
@@ -3674,6 +3676,7 @@
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
 | [3943-number-of-pairs-after-increment](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3943-number-of-pairs-after-increment) |
+| [3960-frequency-balance-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3960-frequency-balance-subarray) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
