@@ -1737,6 +1737,7 @@
 | [3958-minimum-cost-to-split-into-ones-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3958-minimum-cost-to-split-into-ones-ii) |
 | [3959-check-good-integer](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3959-check-good-integer) |
 | [3966-count-good-integers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3966-count-good-integers-in-a-range) |
+| [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -2166,6 +2167,7 @@
 | [3941-password-strength](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3941-password-strength) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3952-maximum-total-value-of-covered-indices) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3955-valid-binary-strings-with-cost-limit) |
+| [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
 | [4019-merge-close-characters-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4019-merge-close-characters-ii) |
@@ -3694,6 +3696,7 @@
 | [3926-count-valid-word-occurrences](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3926-count-valid-word-occurrences) |
 | [3943-number-of-pairs-after-increment](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3943-number-of-pairs-after-increment) |
 | [3960-frequency-balance-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3960-frequency-balance-subarray) |
+| [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
