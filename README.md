@@ -853,6 +853,7 @@
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3960-frequency-balance-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3960-frequency-balance-subarray) |
+| [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
@@ -1452,6 +1453,7 @@
 | [3935-power-update-after-k-th-largest-insertion-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3935-power-update-after-k-th-largest-insertion-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3951-minimum-energy-to-maintain-brightness](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3951-minimum-energy-to-maintain-brightness) |
+| [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
 | [4018-total-sum-of-interaction-cost-in-tree-groups-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4018-total-sum-of-interaction-cost-in-tree-groups-ii) |
 | [4023-elevator-requests-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4023-elevator-requests-ii) |
 | [4027-elevator-requests-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4027-elevator-requests-iii) |
@@ -2663,6 +2665,7 @@
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3948-lexicographically-maximum-mex-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3948-lexicographically-maximum-mex-array) |
 | [3952-maximum-total-value-of-covered-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3952-maximum-total-value-of-covered-indices) |
+| [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 | [4026-maximum-gap-between-stations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4026-maximum-gap-between-stations) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
@@ -3466,6 +3469,7 @@
 | [3898-find-the-degree-of-each-vertex](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3933-largest-local-values-in-a-matrix-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3933-largest-local-values-in-a-matrix-ii) |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
+| [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Stack
