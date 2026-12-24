@@ -858,6 +858,7 @@
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3965-finish-time-of-tasks-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3965-finish-time-of-tasks-i) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
@@ -962,6 +963,7 @@
 | [3953-maximum-score-with-co-prime-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3953-maximum-score-with-co-prime-element) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3955-valid-binary-strings-with-cost-limit) |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
 | [4037-maximum-valid-split-positions-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4037-maximum-valid-split-positions-ii) |
@@ -1266,6 +1268,7 @@
 | [3953-maximum-score-with-co-prime-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3953-maximum-score-with-co-prime-element) |
 | [3960-frequency-balance-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3960-frequency-balance-subarray) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
@@ -2247,6 +2250,7 @@
 | [3859-count-subarrays-with-k-distinct-integers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3859-count-subarrays-with-k-distinct-integers) |
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 | [4044-count-good-cyclic-rotations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4044-count-good-cyclic-rotations) |
@@ -3948,6 +3952,7 @@
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [4033-valid-k-unique-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4033-valid-k-unique-subarrays-i) |
 | [4044-count-good-cyclic-rotations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4044-count-good-cyclic-rotations) |
