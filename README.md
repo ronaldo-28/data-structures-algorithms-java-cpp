@@ -855,6 +855,7 @@
 | [3960-frequency-balance-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3960-frequency-balance-subarray) |
 | [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
@@ -3937,6 +3938,7 @@
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [4033-valid-k-unique-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4033-valid-k-unique-subarrays-i) |
 | [4044-count-good-cyclic-rotations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4044-count-good-cyclic-rotations) |
