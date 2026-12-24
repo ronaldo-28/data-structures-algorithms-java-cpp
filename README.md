@@ -856,6 +856,7 @@
 | [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [3965-finish-time-of-tasks-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3965-finish-time-of-tasks-i) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
@@ -2495,6 +2496,7 @@
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
+| [3965-finish-time-of-tasks-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3965-finish-time-of-tasks-i) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [4023-elevator-requests-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4023-elevator-requests-ii) |
@@ -2901,6 +2903,7 @@
 | [3902-zigzag-level-sum-of-binary-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3902-zigzag-level-sum-of-binary-tree) |
 | [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
 | [3949-subtree-inversion-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3949-subtree-inversion-sum-ii) |
+| [3965-finish-time-of-tasks-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3965-finish-time-of-tasks-i) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [4018-total-sum-of-interaction-cost-in-tree-groups-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4018-total-sum-of-interaction-cost-in-tree-groups-ii) |
@@ -3023,6 +3026,7 @@
 | [3910-count-connected-subgraphs-with-even-node-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3910-count-connected-subgraphs-with-even-node-sum) |
 | [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
 | [3949-subtree-inversion-sum-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3949-subtree-inversion-sum-ii) |
+| [3965-finish-time-of-tasks-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3965-finish-time-of-tasks-i) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [4018-total-sum-of-interaction-cost-in-tree-groups-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4018-total-sum-of-interaction-cost-in-tree-groups-ii) |
