@@ -1736,6 +1736,7 @@
 | [3953-maximum-score-with-co-prime-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3953-maximum-score-with-co-prime-element) |
 | [3958-minimum-cost-to-split-into-ones-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3958-minimum-cost-to-split-into-ones-ii) |
 | [3959-check-good-integer](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3959-check-good-integer) |
+| [3966-count-good-integers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3966-count-good-integers-in-a-range) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -2497,6 +2498,7 @@
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3965-finish-time-of-tasks-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3965-finish-time-of-tasks-i) |
+| [3966-count-good-integers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3966-count-good-integers-in-a-range) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [4023-elevator-requests-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4023-elevator-requests-ii) |
