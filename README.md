@@ -864,6 +864,7 @@
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3976-maximum-subarray-sum-after-multiplier](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3976-maximum-subarray-sum-after-multiplier) |
+| [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -2515,6 +2516,7 @@
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3976-maximum-subarray-sum-after-multiplier](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3976-maximum-subarray-sum-after-multiplier) |
+| [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
 | [4023-elevator-requests-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4023-elevator-requests-ii) |
 | [4027-elevator-requests-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4027-elevator-requests-iii) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
@@ -3400,6 +3402,7 @@
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
 ## Matrix
 |  |
 | ------- |
@@ -4115,6 +4118,7 @@
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 ## Topological Sort
 |  |
@@ -4686,6 +4690,7 @@
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 | [3928-minimum-cost-to-buy-apples-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3928-minimum-cost-to-buy-apples-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
