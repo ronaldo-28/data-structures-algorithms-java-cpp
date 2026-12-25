@@ -865,6 +865,7 @@
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3976-maximum-subarray-sum-after-multiplier](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3976-maximum-subarray-sum-after-multiplier) |
 | [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
+| [3978-unique-middle-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3978-unique-middle-element) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -3717,6 +3718,7 @@
 | [3943-number-of-pairs-after-increment](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3943-number-of-pairs-after-increment) |
 | [3960-frequency-balance-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3960-frequency-balance-subarray) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
+| [3978-unique-middle-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3978-unique-middle-element) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
