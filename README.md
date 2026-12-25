@@ -859,6 +859,7 @@
 | [3965-finish-time-of-tasks-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3965-finish-time-of-tasks-i) |
 | [3967-finish-time-of-tasks-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3967-finish-time-of-tasks-ii) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
+| [3971-maximum-total-value](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3971-maximum-total-value) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
@@ -1742,6 +1743,7 @@
 | [3959-check-good-integer](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3959-check-good-integer) |
 | [3966-count-good-integers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3966-count-good-integers-in-a-range) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
+| [3971-maximum-total-value](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3971-maximum-total-value) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -2683,6 +2685,7 @@
 | [3952-maximum-total-value-of-covered-indices](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3952-maximum-total-value-of-covered-indices) |
 | [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
+| [3971-maximum-total-value](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3971-maximum-total-value) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 | [4026-maximum-gap-between-stations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4026-maximum-gap-between-stations) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
@@ -2820,6 +2823,7 @@
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
+| [3971-maximum-total-value](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3971-maximum-total-value) |
 | [4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii) |
 ## Tree
 |  |
