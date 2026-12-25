@@ -862,6 +862,7 @@
 | [3971-maximum-total-value](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3971-maximum-total-value) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
+| [3974-maximum-total-sum-of-k-selected-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -1463,6 +1464,7 @@
 | [3951-minimum-energy-to-maintain-brightness](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3951-minimum-energy-to-maintain-brightness) |
 | [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
+| [3974-maximum-total-sum-of-k-selected-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [4018-total-sum-of-interaction-cost-in-tree-groups-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4018-total-sum-of-interaction-cost-in-tree-groups-ii) |
 | [4023-elevator-requests-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4023-elevator-requests-ii) |
 | [4027-elevator-requests-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4027-elevator-requests-iii) |
@@ -2686,6 +2688,7 @@
 | [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3971-maximum-total-value](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3971-maximum-total-value) |
+| [3974-maximum-total-sum-of-k-selected-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 | [4026-maximum-gap-between-stations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4026-maximum-gap-between-stations) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
