@@ -870,6 +870,7 @@
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
 | [3985-palindromic-subarray-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3985-palindromic-subarray-sum) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -1759,6 +1760,7 @@
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
@@ -3218,6 +3220,7 @@
 | [3923-minimum-generations-to-target-point](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3923-minimum-generations-to-target-point) |
 | [3925-concatenate-array-with-reverse](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3925-concatenate-array-with-reverse) |
 | [3959-check-good-integer](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3959-check-good-integer) |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [4020-elevator-requests-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4020-elevator-requests-i) |
 | [4039-sum-of-decoded-numbers](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4039-sum-of-decoded-numbers) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4052-cyclically-shift-rows-and-columns) |
