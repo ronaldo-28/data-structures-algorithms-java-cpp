@@ -1758,6 +1758,7 @@
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
@@ -2191,6 +2192,7 @@
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4019-merge-close-characters-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4019-merge-close-characters-ii) |
 | [4026-maximum-gap-between-stations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4026-maximum-gap-between-stations) |
 | [4028-minimum-operations-to-make-a-rotated-palindrome-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4028-minimum-operations-to-make-a-rotated-palindrome-ii) |
