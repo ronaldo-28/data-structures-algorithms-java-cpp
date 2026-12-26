@@ -871,6 +871,7 @@
 | [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
 | [3985-palindromic-subarray-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3985-palindromic-subarray-sum) |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3987-minimum-total-cost-to-process-all-elements) |
+| [3988-create-grid-with-exactly-k-paths-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -1761,6 +1762,7 @@
 | [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3987-minimum-total-cost-to-process-all-elements) |
+| [3988-create-grid-with-exactly-k-paths-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
@@ -3523,6 +3525,7 @@
 | [3933-largest-local-values-in-a-matrix-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3933-largest-local-values-in-a-matrix-ii) |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [3961-maximize-sum-of-device-ratings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3961-maximize-sum-of-device-ratings) |
+| [3988-create-grid-with-exactly-k-paths-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4052-cyclically-shift-rows-and-columns](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4052-cyclically-shift-rows-and-columns) |
 ## Stack
@@ -3875,6 +3878,7 @@
 | [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
 | [3881-direction-assignments-with-exactly-k-visible-people](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3881-direction-assignments-with-exactly-k-visible-people) |
 | [3953-maximum-score-with-co-prime-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3953-maximum-score-with-co-prime-element) |
+| [3988-create-grid-with-exactly-k-paths-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 ## Prefix Sum
 |  |
