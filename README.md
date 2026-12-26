@@ -2183,6 +2183,7 @@
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3955-valid-binary-strings-with-cost-limit) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [3983-subsequence-after-one-replacement](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3983-subsequence-after-one-replacement) |
 | [4019-merge-close-characters-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4019-merge-close-characters-ii) |
 | [4026-maximum-gap-between-stations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4026-maximum-gap-between-stations) |
@@ -2520,6 +2521,7 @@
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3976-maximum-subarray-sum-after-multiplier](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3976-maximum-subarray-sum-after-multiplier) |
 | [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
+| [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [4023-elevator-requests-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4023-elevator-requests-ii) |
 | [4027-elevator-requests-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4027-elevator-requests-iii) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
@@ -3974,6 +3976,7 @@
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
+| [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
 | [4033-valid-k-unique-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4033-valid-k-unique-subarrays-i) |
 | [4044-count-good-cyclic-rotations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4044-count-good-cyclic-rotations) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
