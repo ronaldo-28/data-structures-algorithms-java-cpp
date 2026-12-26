@@ -869,6 +869,7 @@
 | [3979-maximum-valid-pair-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3979-maximum-valid-pair-sum) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
+| [3985-palindromic-subarray-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3985-palindromic-subarray-sum) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -2842,6 +2843,7 @@
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 | [3957-maximum-sum-of-m-non-overlapping-subarrays-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3957-maximum-sum-of-m-non-overlapping-subarrays-ii) |
 | [3971-maximum-total-value](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3971-maximum-total-value) |
+| [3985-palindromic-subarray-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3985-palindromic-subarray-sum) |
 | [4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii) |
 ## Tree
 |  |
@@ -3984,6 +3986,7 @@
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
+| [3985-palindromic-subarray-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3985-palindromic-subarray-sum) |
 | [4033-valid-k-unique-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4033-valid-k-unique-subarrays-i) |
 | [4044-count-good-cyclic-rotations](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4044-count-good-cyclic-rotations) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
@@ -4433,6 +4436,7 @@
 | [3292-minimum-number-of-valid-strings-to-form-target-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3292-minimum-number-of-valid-strings-to-form-target-ii) |
 | [3735-lexicographically-smallest-string-after-reverse-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3735-lexicographically-smallest-string-after-reverse-ii) |
 | [3934-smallest-unique-subarray](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3934-smallest-unique-subarray) |
+| [3985-palindromic-subarray-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3985-palindromic-subarray-sum) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4033-valid-k-unique-subarrays-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4033-valid-k-unique-subarrays-i) |
 ## Z Algorithm
