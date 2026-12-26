@@ -867,6 +867,7 @@
 | [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
 | [3978-unique-middle-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3978-unique-middle-element) |
 | [3979-maximum-valid-pair-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3979-maximum-valid-pair-sum) |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -1752,6 +1753,7 @@
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [3971-maximum-total-value](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3971-maximum-total-value) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
