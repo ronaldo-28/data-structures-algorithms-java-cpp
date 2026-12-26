@@ -1,22 +1,17 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        unordered_map<int,int> m;
-
-        // Count toggles for each bulb
-        for (int i : bulbs) {
-            m[i]++;
-        }
-
+        int arr[100]={0};
         vector<int> ans;
-
-        // Keep bulbs toggled odd number of times
-        for (auto i : m) {
-            if (i.second % 2)
-                ans.push_back(i.first);
+        int n=bulbs.size();
+        for(int i=0;i<n;i++){
+            arr[bulbs[i]-1]++;
         }
-
-        sort(ans.begin(), ans.end());
+        for(int i=0;i<100;i++){
+            if(arr[i]%2!=0)
+                ans.push_back(i+1);
+        }
+        sort(ans.begin(),ans.end());
         return ans;
     }
 };
