@@ -868,6 +868,7 @@
 | [3978-unique-middle-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3978-unique-middle-element) |
 | [3979-maximum-valid-pair-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3979-maximum-valid-pair-sum) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
+| [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3991-sort-array-using-prefix-reversals) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
@@ -972,6 +973,7 @@
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3955-valid-binary-strings-with-cost-limit) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [3979-maximum-valid-pair-sum](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3979-maximum-valid-pair-sum) |
+| [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4024-nearest-available-drone) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
 | [4037-maximum-valid-split-positions-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4037-maximum-valid-split-positions-ii) |
@@ -1754,6 +1756,7 @@
 | [3971-maximum-total-value](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3971-maximum-total-value) |
 | [3973-distinct-gate-paths-to-lca](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3973-distinct-gate-paths-to-lca) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
+| [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
 | [3990-create-grid-with-exactly-k-paths-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3990-create-grid-with-exactly-k-paths-ii) |
 | [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4004-minimum-moves-to-balance-circular-array-ii) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
@@ -2524,6 +2527,7 @@
 | [3976-maximum-subarray-sum-after-multiplier](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3976-maximum-subarray-sum-after-multiplier) |
 | [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
 | [3981-count-distinct-ways-to-form-target-from-two-strings](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3981-count-distinct-ways-to-form-target-from-two-strings) |
+| [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
 | [4023-elevator-requests-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4023-elevator-requests-ii) |
 | [4027-elevator-requests-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4027-elevator-requests-iii) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
@@ -3125,6 +3129,7 @@
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3927-minimize-array-sum-using-divisible-replacements) |
 | [3953-maximum-score-with-co-prime-element](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3953-maximum-score-with-co-prime-element) |
+| [3984-divisible-game](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/3984-divisible-game) |
 | [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4005-minimum-operations-to-make-array-equal-iii) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4035-maximum-valid-split-positions-i) |
 | [4037-maximum-valid-split-positions-ii](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/4037-maximum-valid-split-positions-ii) |
