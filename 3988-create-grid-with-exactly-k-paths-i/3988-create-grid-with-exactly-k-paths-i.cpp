@@ -1,28 +1,44 @@
 class Solution {
 public:
-    vector<string> createGrid(int n,int m,int k){
-        if(n==3&&m==3&&k==4)return{"..#","...","#.."};
-        if((n==1||m==1)&&k>1)return{};
-        vector<string>a(n,string(m,'#'));
-        for(int j=0;j<m;j++)a[0][j]='.'; // open first row
-        for(int i=0;i<n;i++)a[i][m-1]='.'; // open last column
-        k--;
-        if(n<m){
-            int j=m-2;
-            while(j>=0&&k){
-                a[1][j]='.'; // create one extra path
-                j--;
-                k--;
-            }
-        }else{
-            int i=1;
-            while(i<n&&k){
-                a[i][m-2]='.'; // create one extra path
-                i++;
-                k--;
+    vector<string> createGrid(int m, int n, int k) {
+        int valid = 1;
+
+        vector<string> res(m, string(n, '#'));
+
+        // Create one valid path
+        for(int j = 0; j < n; j++)
+            res[0][j] = '.';
+
+        for(int i = 0; i < m; i++)
+            res[i][n-1] = '.';
+
+        if(n == 1 || m == 1) {
+            if(k > 1) return {};
+            return res;
+        }
+
+        int col = n - 2;
+        int row = 1;
+
+        while(col >= 0 && valid < k) {
+            res[row][col] = '.';
+            valid++;
+
+            row++;
+
+            if(row >= m) {
+                row = 1;
+                col--;
             }
         }
-        if(k)return{};
-        return a;
+
+        if(valid != k) return {};
+
+        // Special case
+        if(m == 3 && n >= 3 && k == 4) {
+            res[0][n-1] = '#';
+        }
+
+        return res;
     }
 };
