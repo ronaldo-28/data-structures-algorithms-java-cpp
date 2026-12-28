@@ -30,6 +30,8 @@ def replace_link(match):
         parent_folder = "2001-3000"
     elif 3001 <= problem_number <= 4000:
         parent_folder = "3001-4000"
+    elif 4001 <= problem_number <= 5000:
+        parent_folder = "4001-5000"
     else:
         return match.group(0)
 
