@@ -46,6 +46,7 @@
 | [0362-design-hit-counter](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0362-design-hit-counter) |
 | [0370-range-addition](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0370-range-addition) |
 | [0379-design-phone-directory](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0379-design-phone-directory) |
+| [0384-shuffle-an-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/0384-shuffle-an-array) |
 | [0411-minimum-unique-word-abbreviation](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0411-minimum-unique-word-abbreviation) |
 | [0418-sentence-screen-fitting](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0418-sentence-screen-fitting) |
 | [0422-valid-word-square](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0422-valid-word-square) |
@@ -1498,6 +1499,7 @@
 | [0356-line-reflection](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0356-line-reflection) |
 | [0360-sort-transformed-array](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0360-sort-transformed-array) |
 | [0369-plus-one-linked-list](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0369-plus-one-linked-list) |
+| [0384-shuffle-an-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/0384-shuffle-an-array) |
 | [0469-convex-polygon](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0469-convex-polygon) |
 | [0573-squirrel-simulation](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0573-squirrel-simulation) |
 | [0625-minimum-factorization](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0625-minimum-factorization) |
@@ -4584,6 +4586,7 @@
 | [0359-logger-rate-limiter](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0359-logger-rate-limiter) |
 | [0362-design-hit-counter](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0362-design-hit-counter) |
 | [0379-design-phone-directory](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0379-design-phone-directory) |
+| [0384-shuffle-an-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/0384-shuffle-an-array) |
 | [0431-encode-n-ary-tree-to-binary-tree](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0431-encode-n-ary-tree-to-binary-tree) |
 | [0588-design-in-memory-file-system](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0588-design-in-memory-file-system) |
 | [0604-design-compressed-string-iterator](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0604-design-compressed-string-iterator) |
@@ -5255,4 +5258,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Randomized
+|  |
+| ------- |
+| [0384-shuffle-an-array](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/0384-shuffle-an-array) |
 <!---LeetCode Topics End-->
