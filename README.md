@@ -4,6 +4,9 @@
 ## Array
 |  |
 | ------- |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0453-minimum-moves-to-equal-array-elements) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0628-maximum-product-of-three-numbers](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0628-maximum-product-of-three-numbers) |
 | [0157-read-n-characters-given-read4](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0157-read-n-characters-given-read4) |
 | [0158-read-n-characters-given-read4-ii-call-multiple-times](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0158-read-n-characters-given-read4-ii-call-multiple-times) |
 | [0163-missing-ranges](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0163-missing-ranges) |
@@ -48,8 +51,6 @@
 | [0422-valid-word-square](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0422-valid-word-square) |
 | [0425-word-squares](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0425-word-squares) |
 | [0444-sequence-reconstruction](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0444-sequence-reconstruction) |
-| [0453-minimum-moves-to-equal-array-elements](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0453-minimum-moves-to-equal-array-elements) |
-| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0465-optimal-account-balancing](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0465-optimal-account-balancing) |
 | [0469-convex-polygon](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0469-convex-polygon) |
 | [0484-find-permutation](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0484-find-permutation) |
@@ -68,7 +69,6 @@
 | [0582-kill-process](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0582-kill-process) |
 | [0604-design-compressed-string-iterator](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0604-design-compressed-string-iterator) |
 | [0616-add-bold-tag-in-string](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0616-add-bold-tag-in-string) |
-| [0628-maximum-product-of-three-numbers](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0628-maximum-product-of-three-numbers) |
 | [0631-design-excel-sum-formula](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0631-design-excel-sum-formula) |
 | [0644-maximum-average-subarray-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0644-maximum-average-subarray-ii) |
 | [0656-coin-path](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0656-coin-path) |
@@ -879,9 +879,6 @@
 | [3995-minimum-cost-to-convert-string-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3995-minimum-cost-to-convert-string-iii) |
 | [3996-even-number-of-knight-moves](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3996-even-number-of-knight-moves) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3998-transform-binary-string-using-subsequence-sort) |
-| [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4004-minimum-moves-to-balance-circular-array-ii) |
-| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
-| [4018-total-sum-of-interaction-cost-in-tree-groups-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4018-total-sum-of-interaction-cost-in-tree-groups-ii) |
 | [4020-elevator-requests-i](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4020-elevator-requests-i) |
 | [4023-elevator-requests-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4023-elevator-requests-ii) |
 | [4024-nearest-available-drone](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4024-nearest-available-drone) |
@@ -904,6 +901,9 @@
 | [4062-transform-array-using-pair-operations](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4062-transform-array-using-pair-operations) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
 | [4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii) |
+| [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4004-minimum-moves-to-balance-circular-array-ii) |
+| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
+| [4018-total-sum-of-interaction-cost-in-tree-groups-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4018-total-sum-of-interaction-cost-in-tree-groups-ii) |
 ## Enumeration
 |  |
 | ------- |
@@ -989,8 +989,8 @@
 ## Hash Table
 |  |
 | ------- |
-| [0159-longest-substring-with-at-most-two-distinct-characters](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0159-longest-substring-with-at-most-two-distinct-characters) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0160-intersection-of-two-linked-lists) |
+| [0159-longest-substring-with-at-most-two-distinct-characters](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0159-longest-substring-with-at-most-two-distinct-characters) |
 | [0170-two-sum-iii-data-structure-design](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0170-two-sum-iii-data-structure-design) |
 | [0244-shortest-word-distance-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0244-shortest-word-distance-ii) |
 | [0246-strobogrammatic-number](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0246-strobogrammatic-number) |
@@ -1290,15 +1290,17 @@
 | [3972-valid-subarrays-with-matching-sum-digits-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3972-valid-subarrays-with-matching-sum-digits-ii) |
 | [3991-sort-array-using-prefix-reversals](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3991-sort-array-using-prefix-reversals) |
 | [3999-minimum-number-of-string-groups-through-transformations](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3999-minimum-number-of-string-groups-through-transformations) |
-| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
-| [4019-merge-close-characters-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4019-merge-close-characters-ii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4038-count-integers-appearing-in-a-single-block) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
 | [4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii) |
+| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
+| [4019-merge-close-characters-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4019-merge-close-characters-ii) |
 ## Sorting
 |  |
 | ------- |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0628-maximum-product-of-three-numbers](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0628-maximum-product-of-three-numbers) |
 | [0252-meeting-rooms](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0252-meeting-rooms) |
 | [0253-meeting-rooms-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0253-meeting-rooms-ii) |
 | [0259-3sum-smaller](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0259-3sum-smaller) |
@@ -1307,10 +1309,8 @@
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0314-binary-tree-vertical-order-traversal) |
 | [0358-rearrange-string-k-distance-apart](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0358-rearrange-string-k-distance-apart) |
 | [0360-sort-transformed-array](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0360-sort-transformed-array) |
-| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0527-word-abbreviation](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0527-word-abbreviation) |
 | [0588-design-in-memory-file-system](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0588-design-in-memory-file-system) |
-| [0628-maximum-product-of-three-numbers](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0628-maximum-product-of-three-numbers) |
 | [0642-design-search-autocomplete-system](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0642-design-search-autocomplete-system) |
 | [0694-number-of-distinct-islands](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0694-number-of-distinct-islands) |
 | [0711-number-of-distinct-islands-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0711-number-of-distinct-islands-ii) |
@@ -1483,27 +1483,27 @@
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3962-maximum-subarray-sum-after-at-most-k-swaps) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3974-maximum-total-sum-of-k-selected-elements) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3992-rearrange-string-to-avoid-character-pair) |
-| [4018-total-sum-of-interaction-cost-in-tree-groups-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4018-total-sum-of-interaction-cost-in-tree-groups-ii) |
 | [4023-elevator-requests-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4023-elevator-requests-ii) |
 | [4027-elevator-requests-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4027-elevator-requests-iii) |
+| [4018-total-sum-of-interaction-cost-in-tree-groups-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4018-total-sum-of-interaction-cost-in-tree-groups-ii) |
 ## Math
 |  |
 | ------- |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0453-minimum-moves-to-equal-array-elements) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0628-maximum-product-of-three-numbers](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0672-bulb-switcher-ii) |
 | [0294-flip-game-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0294-flip-game-ii) |
 | [0296-best-meeting-point](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0296-best-meeting-point) |
 | [0356-line-reflection](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0356-line-reflection) |
 | [0360-sort-transformed-array](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0360-sort-transformed-array) |
 | [0369-plus-one-linked-list](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0369-plus-one-linked-list) |
-| [0453-minimum-moves-to-equal-array-elements](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0453-minimum-moves-to-equal-array-elements) |
-| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0469-convex-polygon](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0469-convex-polygon) |
 | [0573-squirrel-simulation](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0573-squirrel-simulation) |
 | [0625-minimum-factorization](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0625-minimum-factorization) |
-| [0628-maximum-product-of-three-numbers](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0628-maximum-product-of-three-numbers) |
 | [0634-find-the-derangement-of-an-array](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0634-find-the-derangement-of-an-array) |
 | [0651-4-keys-keyboard](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0651-4-keys-keyboard) |
 | [0660-remove-9](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0660-remove-9) |
-| [0672-bulb-switcher-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0672-bulb-switcher-ii) |
 | [0750-number-of-corner-rectangles](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0750-number-of-corner-rectangles) |
 | [0772-basic-calculator-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0772-basic-calculator-iii) |
 | [0800-similar-rgb-color](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0800-similar-rgb-color) |
@@ -1774,23 +1774,23 @@
 | [3993-maximum-value-of-an-alternating-sequence](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3993-maximum-value-of-an-alternating-sequence) |
 | [3996-even-number-of-knight-moves](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3996-even-number-of-knight-moves) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/4000-largest-integer-with-given-digit-sum) |
-| [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4004-minimum-moves-to-balance-circular-array-ii) |
-| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
-| [4028-minimum-operations-to-make-a-rotated-palindrome-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4028-minimum-operations-to-make-a-rotated-palindrome-ii) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4034-minimum-bishop-moves-to-reach-target) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4035-maximum-valid-split-positions-i) |
 | [4037-maximum-valid-split-positions-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4037-maximum-valid-split-positions-ii) |
 | [4039-sum-of-decoded-numbers](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4039-sum-of-decoded-numbers) |
 | [4050-minimum-days-to-score-exactly-n-points](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4050-minimum-days-to-score-exactly-n-points) |
+| [4004-minimum-moves-to-balance-circular-array-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4004-minimum-moves-to-balance-circular-array-ii) |
+| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
+| [4028-minimum-operations-to-make-a-rotated-palindrome-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4028-minimum-operations-to-make-a-rotated-palindrome-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0672-bulb-switcher-ii) |
 | [0266-palindrome-permutation](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0266-palindrome-permutation) |
 | [0320-generalized-abbreviation](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0320-generalized-abbreviation) |
 | [0351-android-unlock-patterns](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0351-android-unlock-patterns) |
 | [0411-minimum-unique-word-abbreviation](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0411-minimum-unique-word-abbreviation) |
 | [0465-optimal-account-balancing](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0465-optimal-account-balancing) |
-| [0672-bulb-switcher-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0672-bulb-switcher-ii) |
 | [0751-ip-to-cidr](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0751-ip-to-cidr) |
 | [1066-campus-bikes-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1066-campus-bikes-ii) |
 | [1256-encode-number](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1256-encode-number) |
@@ -1912,6 +1912,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0020-valid-parentheses) |
+| [0940-distinct-subsequences-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0940-distinct-subsequences-ii) |
 | [0159-longest-substring-with-at-most-two-distinct-characters](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0159-longest-substring-with-at-most-two-distinct-characters) |
 | [0161-one-edit-distance](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0161-one-edit-distance) |
 | [0186-reverse-words-in-a-string-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0186-reverse-words-in-a-string-ii) |
@@ -1959,7 +1960,6 @@
 | [0758-bold-words-in-string](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0758-bold-words-in-string) |
 | [0772-basic-calculator-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0772-basic-calculator-iii) |
 | [0800-similar-rgb-color](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0800-similar-rgb-color) |
-| [0940-distinct-subsequences-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1021-remove-outermost-parentheses) |
 | [1055-shortest-way-to-form-string](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1055-shortest-way-to-form-string) |
 | [1058-minimize-rounding-error-to-meet-target](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1058-minimize-rounding-error-to-meet-target) |
@@ -2211,12 +2211,12 @@
 | [3995-minimum-cost-to-convert-string-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3995-minimum-cost-to-convert-string-iii) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3998-transform-binary-string-using-subsequence-sort) |
 | [3999-minimum-number-of-string-groups-through-transformations](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3999-minimum-number-of-string-groups-through-transformations) |
-| [4019-merge-close-characters-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4019-merge-close-characters-ii) |
 | [4026-maximum-gap-between-stations](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4026-maximum-gap-between-stations) |
-| [4028-minimum-operations-to-make-a-rotated-palindrome-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4028-minimum-operations-to-make-a-rotated-palindrome-ii) |
 | [4030-check-ascii-palindromic](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4030-check-ascii-palindromic) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4036-lexicographically-largest-string-after-pair-transformations) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
+| [4019-merge-close-characters-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4019-merge-close-characters-ii) |
+| [4028-minimum-operations-to-make-a-rotated-palindrome-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4028-minimum-operations-to-make-a-rotated-palindrome-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -2295,6 +2295,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0940-distinct-subsequences-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0940-distinct-subsequences-ii) |
 | [0256-paint-house](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0256-paint-house) |
 | [0265-paint-house-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0265-paint-house-ii) |
 | [0276-paint-fence](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0276-paint-fence) |
@@ -2313,7 +2314,6 @@
 | [0656-coin-path](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0656-coin-path) |
 | [0727-minimum-window-subsequence](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0727-minimum-window-subsequence) |
 | [0750-number-of-corner-rectangles](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0750-number-of-corner-rectangles) |
-| [0940-distinct-subsequences-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0940-distinct-subsequences-ii) |
 | [1406-stone-game-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1510-stone-game-iv) |
 | [1062-longest-repeating-substring](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1062-longest-repeating-substring) |
@@ -2971,6 +2971,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0672-bulb-switcher-ii) |
 | [0156-binary-tree-upside-down](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0156-binary-tree-upside-down) |
 | [0250-count-univalue-subtrees](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0250-count-univalue-subtrees) |
 | [0261-graph-valid-tree](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0261-graph-valid-tree) |
@@ -2999,7 +3000,6 @@
 | [0642-design-search-autocomplete-system](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0642-design-search-autocomplete-system) |
 | [0663-equal-tree-partition](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0663-equal-tree-partition) |
 | [0666-path-sum-iv](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0666-path-sum-iv) |
-| [0672-bulb-switcher-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0672-bulb-switcher-ii) |
 | [0694-number-of-distinct-islands](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0694-number-of-distinct-islands) |
 | [0711-number-of-distinct-islands-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0711-number-of-distinct-islands-ii) |
 | [0737-sentence-similarity-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0737-sentence-similarity-ii) |
@@ -3160,9 +3160,9 @@
 | [3927-minimize-array-sum-using-divisible-replacements](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3927-minimize-array-sum-using-divisible-replacements) |
 | [3953-maximum-score-with-co-prime-element](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3953-maximum-score-with-co-prime-element) |
 | [3984-divisible-game](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3984-divisible-game) |
-| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
 | [4035-maximum-valid-split-positions-i](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4035-maximum-valid-split-positions-i) |
 | [4037-maximum-valid-split-positions-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4037-maximum-valid-split-positions-ii) |
+| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
 ## Simulation
 |  |
 | ------- |
@@ -3251,6 +3251,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0672-bulb-switcher-ii) |
 | [0261-graph-valid-tree](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0269-alien-dictionary) |
 | [0286-walls-and-gates](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0286-walls-and-gates) |
@@ -3266,7 +3267,6 @@
 | [0499-the-maze-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0499-the-maze-iii) |
 | [0505-the-maze-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0505-the-maze-ii) |
 | [0582-kill-process](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0582-kill-process) |
-| [0672-bulb-switcher-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1-1000/0672-bulb-switcher-ii) |
 | [0694-number-of-distinct-islands](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0694-number-of-distinct-islands) |
 | [0711-number-of-distinct-islands-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0711-number-of-distinct-islands-ii) |
 | [0737-sentence-similarity-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0737-sentence-similarity-ii) |
@@ -3763,8 +3763,8 @@
 | [3960-frequency-balance-subarray](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3960-frequency-balance-subarray) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3968-maximum-manhattan-distance-after-all-moves) |
 | [3978-unique-middle-element](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/3001-4000/3978-unique-middle-element) |
-| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/4001-5000/4038-count-integers-appearing-in-a-single-block) |
+| [4005-minimum-operations-to-make-array-equal-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/4005-minimum-operations-to-make-array-equal-iii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -4122,6 +4122,7 @@
 | [1724-checking-existence-of-edge-length-limited-paths-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1724-checking-existence-of-edge-length-limited-paths-ii) |
 | [1810-minimum-path-cost-in-a-hidden-grid](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1810-minimum-path-cost-in-a-hidden-grid) |
 | [1820-maximum-number-of-accepted-invitations](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/1001-2000/1820-maximum-number-of-accepted-invitations) |
+| [1791-find-center-of-star-graph](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/1791-find-center-of-star-graph) |
 | [2858-minimum-edge-reversals-so-every-node-is-reachable](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/2001-3000/2858-minimum-edge-reversals-so-every-node-is-reachable) |
 | [2876-count-visited-nodes-in-a-directed-graph](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/2001-3000/2876-count-visited-nodes-in-a-directed-graph) |
 | [2924-find-champion-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/2001-3000/2924-find-champion-ii) |
