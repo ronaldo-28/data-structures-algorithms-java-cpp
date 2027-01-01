@@ -4771,6 +4771,7 @@
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/ronaldo-28/dataStructesAndAlgolithms/tree/master/0176-second-highest-salary) |
 | [0512-game-play-analysis-ii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0512-game-play-analysis-ii) |
 | [0534-game-play-analysis-iii](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0534-game-play-analysis-iii) |
 | [0569-median-employee-salary](https://github.com/ronaldo-28/data-structures-algorithms-java-cpp/tree/main/premium%20questions/0569-median-employee-salary) |
